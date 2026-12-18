@@ -1,0 +1,24 @@
+[project]
+name = "tensile-st117173"
+version = "1.0.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy==2.4.3",
+    "scipy==1.15.3",
+    "scikit-learn==1.7.2",
+    "matplotlib==3.10.7",
+    "threadpoolctl==3.6.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.9,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "tensile"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.11"]
+
+[tool.ruff]
+line-length = 100

@@ -1,0 +1,1937 @@
+source,cut,model,base,parameters,inner_mae,chosen
+Ayhan & Schafer (2015),2,Hockett-Sherby,HS-200,"(2, 3000)",158.2413980347107,False
+Ayhan & Schafer (2015),2,Hockett-Sherby,HS-200,"(1, 3000)",54.515396399642036,False
+Ayhan & Schafer (2015),2,Hockett-Sherby,HS-200,"(2, 500)",83.87022582381925,False
+Ayhan & Schafer (2015),2,Hockett-Sherby,HS-200,"(2, 200)",44.51104156235396,True
+Ayhan & Schafer (2015),2,KRR,Last,"(0.005, 0.02)",13.82382751930536,False
+Ayhan & Schafer (2015),2,KRR,Last,"(0.005, 0.2)",14.868652657238549,False
+Ayhan & Schafer (2015),2,KRR,Last,"(0.015, 0.02)",12.807612120531855,False
+Ayhan & Schafer (2015),2,KRR,Last,"(0.015, 0.2)",14.175613748367349,False
+Ayhan & Schafer (2015),2,KRR,Last,"(0.04, 0.02)",12.640759502533703,True
+Ayhan & Schafer (2015),2,KRR,Last,"(0.04, 0.2)",12.811715051628374,False
+Ayhan & Schafer (2015),2,MLP,Last,"((12,), 0.01)",11.92137219082283,False
+Ayhan & Schafer (2015),2,MLP,Last,"((12,), 0.1)",11.946649734989565,False
+Ayhan & Schafer (2015),2,MLP,Last,"((24, 12), 0.01)",12.07677992726539,False
+Ayhan & Schafer (2015),2,MLP,Last,"((24, 12), 0.1)",11.770340837524456,True
+Ayhan & Schafer (2015),2,Voce+KRR,Voce,"(0.005, 0.02)",13.160466491034477,False
+Ayhan & Schafer (2015),2,Voce+KRR,Voce,"(0.005, 0.2)",14.851168686504174,False
+Ayhan & Schafer (2015),2,Voce+KRR,Voce,"(0.015, 0.02)",12.22915947571799,True
+Ayhan & Schafer (2015),2,Voce+KRR,Voce,"(0.015, 0.2)",13.541444534008543,False
+Ayhan & Schafer (2015),2,Voce+KRR,Voce,"(0.04, 0.02)",12.949117156774896,False
+Ayhan & Schafer (2015),2,Voce+KRR,Voce,"(0.04, 0.2)",12.917619336842945,False
+Ayhan & Schafer (2015),2,Voce+MLP,Voce,"((12,), 0.01)",13.105183797590696,False
+Ayhan & Schafer (2015),2,Voce+MLP,Voce,"((12,), 0.1)",13.184930127727403,False
+Ayhan & Schafer (2015),2,Voce+MLP,Voce,"((24, 12), 0.01)",12.337718256076784,False
+Ayhan & Schafer (2015),2,Voce+MLP,Voce,"((24, 12), 0.1)",12.097479624015202,True
+Ayhan & Schafer (2015),2,Swift+KRR,Swift,"(0.005, 0.02)",13.444781163576605,False
+Ayhan & Schafer (2015),2,Swift+KRR,Swift,"(0.005, 0.2)",15.11569165783644,False
+Ayhan & Schafer (2015),2,Swift+KRR,Swift,"(0.015, 0.02)",12.154222960618087,True
+Ayhan & Schafer (2015),2,Swift+KRR,Swift,"(0.015, 0.2)",13.228828667088408,False
+Ayhan & Schafer (2015),2,Swift+KRR,Swift,"(0.04, 0.02)",13.278609004689937,False
+Ayhan & Schafer (2015),2,Swift+KRR,Swift,"(0.04, 0.2)",13.10204021828849,False
+Ayhan & Schafer (2015),2,Swift+MLP,Swift,"((12,), 0.01)",13.104345071384122,False
+Ayhan & Schafer (2015),2,Swift+MLP,Swift,"((12,), 0.1)",12.929460469705413,False
+Ayhan & Schafer (2015),2,Swift+MLP,Swift,"((24, 12), 0.01)",12.995328143532797,False
+Ayhan & Schafer (2015),2,Swift+MLP,Swift,"((24, 12), 0.1)",12.582948507253189,True
+Ayhan & Schafer (2015),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",13.333269285426594,False
+Ayhan & Schafer (2015),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",14.911592200593635,False
+Ayhan & Schafer (2015),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",12.635574876382522,True
+Ayhan & Schafer (2015),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",14.081173639412274,False
+Ayhan & Schafer (2015),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",13.074844042769465,False
+Ayhan & Schafer (2015),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",13.157131726829201,False
+Ayhan & Schafer (2015),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",12.607635585236707,False
+Ayhan & Schafer (2015),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",12.466946624953222,True
+Ayhan & Schafer (2015),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",12.659682939823476,False
+Ayhan & Schafer (2015),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",12.67738960589587,False
+Ding (2022),2,Hockett-Sherby,HS-200,"(2, 3000)",158.9358384412023,False
+Ding (2022),2,Hockett-Sherby,HS-200,"(1, 3000)",55.606762895536704,False
+Ding (2022),2,Hockett-Sherby,HS-200,"(2, 500)",85.45771507945825,False
+Ding (2022),2,Hockett-Sherby,HS-200,"(2, 200)",45.07621790379732,True
+Ding (2022),2,KRR,Last,"(0.005, 0.02)",14.699782965891886,False
+Ding (2022),2,KRR,Last,"(0.005, 0.2)",14.38675948120758,False
+Ding (2022),2,KRR,Last,"(0.015, 0.02)",12.431791602403388,False
+Ding (2022),2,KRR,Last,"(0.015, 0.2)",13.022481133896433,False
+Ding (2022),2,KRR,Last,"(0.04, 0.02)",12.499650531541372,False
+Ding (2022),2,KRR,Last,"(0.04, 0.2)",12.01871987576373,True
+Ding (2022),2,MLP,Last,"((12,), 0.01)",11.747487956170861,False
+Ding (2022),2,MLP,Last,"((12,), 0.1)",11.612869153841135,False
+Ding (2022),2,MLP,Last,"((24, 12), 0.01)",10.899729141631378,False
+Ding (2022),2,MLP,Last,"((24, 12), 0.1)",10.885015490406037,True
+Ding (2022),2,Voce+KRR,Voce,"(0.005, 0.02)",12.56273157129524,False
+Ding (2022),2,Voce+KRR,Voce,"(0.005, 0.2)",15.933375165418243,False
+Ding (2022),2,Voce+KRR,Voce,"(0.015, 0.02)",12.161118840848436,True
+Ding (2022),2,Voce+KRR,Voce,"(0.015, 0.2)",13.223050610450013,False
+Ding (2022),2,Voce+KRR,Voce,"(0.04, 0.02)",13.17113183323608,False
+Ding (2022),2,Voce+KRR,Voce,"(0.04, 0.2)",12.844375255106808,False
+Ding (2022),2,Voce+MLP,Voce,"((12,), 0.01)",13.882153829910369,False
+Ding (2022),2,Voce+MLP,Voce,"((12,), 0.1)",13.689738600680027,True
+Ding (2022),2,Voce+MLP,Voce,"((24, 12), 0.01)",14.189891295291197,False
+Ding (2022),2,Voce+MLP,Voce,"((24, 12), 0.1)",13.99379185472907,False
+Ding (2022),2,Swift+KRR,Swift,"(0.005, 0.02)",15.600891400733083,False
+Ding (2022),2,Swift+KRR,Swift,"(0.005, 0.2)",15.850719697118514,False
+Ding (2022),2,Swift+KRR,Swift,"(0.015, 0.02)",14.788024393598471,False
+Ding (2022),2,Swift+KRR,Swift,"(0.015, 0.2)",14.710473135783829,True
+Ding (2022),2,Swift+KRR,Swift,"(0.04, 0.02)",15.594552584279663,False
+Ding (2022),2,Swift+KRR,Swift,"(0.04, 0.2)",14.719353843675846,False
+Ding (2022),2,Swift+MLP,Swift,"((12,), 0.01)",12.388901722383949,False
+Ding (2022),2,Swift+MLP,Swift,"((12,), 0.1)",12.558263198048744,False
+Ding (2022),2,Swift+MLP,Swift,"((24, 12), 0.01)",12.713669684692807,False
+Ding (2022),2,Swift+MLP,Swift,"((24, 12), 0.1)",12.348936283377729,True
+Ding (2022),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",14.016470936952475,False
+Ding (2022),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",16.056152043640115,False
+Ding (2022),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",14.321668241246597,False
+Ding (2022),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",14.307184800305668,False
+Ding (2022),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",14.810124684671859,False
+Ding (2022),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",13.977746220019045,True
+Ding (2022),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",13.077403832298756,False
+Ding (2022),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",13.059716078381731,True
+Ding (2022),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",13.529051923972526,False
+Ding (2022),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",13.12959140481939,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby,HS-200,"(2, 3000)",152.9136761176531,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby,HS-200,"(1, 3000)",54.50608239892969,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby,HS-200,"(2, 500)",82.91589406152855,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby,HS-200,"(2, 200)",44.91115792051072,True
+Fratamico et al. (2018a; b),2,KRR,Last,"(0.005, 0.02)",17.235297491890808,False
+Fratamico et al. (2018a; b),2,KRR,Last,"(0.005, 0.2)",15.274832890200509,False
+Fratamico et al. (2018a; b),2,KRR,Last,"(0.015, 0.02)",14.021676715953937,False
+Fratamico et al. (2018a; b),2,KRR,Last,"(0.015, 0.2)",14.187781799425942,False
+Fratamico et al. (2018a; b),2,KRR,Last,"(0.04, 0.02)",13.70871646404469,False
+Fratamico et al. (2018a; b),2,KRR,Last,"(0.04, 0.2)",13.449133648150818,True
+Fratamico et al. (2018a; b),2,MLP,Last,"((12,), 0.01)",12.690121200342148,False
+Fratamico et al. (2018a; b),2,MLP,Last,"((12,), 0.1)",12.69871299593573,False
+Fratamico et al. (2018a; b),2,MLP,Last,"((24, 12), 0.01)",12.660628536696393,True
+Fratamico et al. (2018a; b),2,MLP,Last,"((24, 12), 0.1)",12.700205087040704,False
+Fratamico et al. (2018a; b),2,Voce+KRR,Voce,"(0.005, 0.02)",20.766176698669135,False
+Fratamico et al. (2018a; b),2,Voce+KRR,Voce,"(0.005, 0.2)",18.543884886040626,False
+Fratamico et al. (2018a; b),2,Voce+KRR,Voce,"(0.015, 0.02)",15.789262650904654,False
+Fratamico et al. (2018a; b),2,Voce+KRR,Voce,"(0.015, 0.2)",15.226355529621195,False
+Fratamico et al. (2018a; b),2,Voce+KRR,Voce,"(0.04, 0.02)",14.60163713844577,True
+Fratamico et al. (2018a; b),2,Voce+KRR,Voce,"(0.04, 0.2)",14.855687184095892,False
+Fratamico et al. (2018a; b),2,Voce+MLP,Voce,"((12,), 0.01)",13.371814987653776,True
+Fratamico et al. (2018a; b),2,Voce+MLP,Voce,"((12,), 0.1)",13.542100728971258,False
+Fratamico et al. (2018a; b),2,Voce+MLP,Voce,"((24, 12), 0.01)",15.686477683114763,False
+Fratamico et al. (2018a; b),2,Voce+MLP,Voce,"((24, 12), 0.1)",15.383149889847987,False
+Fratamico et al. (2018a; b),2,Swift+KRR,Swift,"(0.005, 0.02)",15.237396217874956,True
+Fratamico et al. (2018a; b),2,Swift+KRR,Swift,"(0.005, 0.2)",15.448738220281841,False
+Fratamico et al. (2018a; b),2,Swift+KRR,Swift,"(0.015, 0.02)",16.106075007154654,False
+Fratamico et al. (2018a; b),2,Swift+KRR,Swift,"(0.015, 0.2)",15.694442247628796,False
+Fratamico et al. (2018a; b),2,Swift+KRR,Swift,"(0.04, 0.02)",15.973766291551778,False
+Fratamico et al. (2018a; b),2,Swift+KRR,Swift,"(0.04, 0.2)",15.508158319019138,False
+Fratamico et al. (2018a; b),2,Swift+MLP,Swift,"((12,), 0.01)",14.052011397525654,False
+Fratamico et al. (2018a; b),2,Swift+MLP,Swift,"((12,), 0.1)",14.380390142312589,False
+Fratamico et al. (2018a; b),2,Swift+MLP,Swift,"((24, 12), 0.01)",12.1149840823813,False
+Fratamico et al. (2018a; b),2,Swift+MLP,Swift,"((24, 12), 0.1)",12.10319815599048,True
+Fratamico et al. (2018a; b),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",21.33278146773619,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",18.268209132140846,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",16.009105300738828,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",15.81974300269815,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",15.413684941320971,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",15.247441011137415,True
+Fratamico et al. (2018a; b),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",13.862594631125386,True
+Fratamico et al. (2018a; b),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",14.447737371550598,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",14.814077366683469,False
+Fratamico et al. (2018a; b),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",14.730734455899206,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby,HS-200,"(2, 3000)",144.97169976934106,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby,HS-200,"(1, 3000)",54.231870545172455,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby,HS-200,"(2, 500)",82.19678587195143,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby,HS-200,"(2, 200)",46.81281932031247,True
+Padilla-Llano et al. (2014),2,KRR,Last,"(0.005, 0.02)",19.326038519547723,False
+Padilla-Llano et al. (2014),2,KRR,Last,"(0.005, 0.2)",14.984352496662517,False
+Padilla-Llano et al. (2014),2,KRR,Last,"(0.015, 0.02)",13.89122077252732,False
+Padilla-Llano et al. (2014),2,KRR,Last,"(0.015, 0.2)",14.411582956008946,False
+Padilla-Llano et al. (2014),2,KRR,Last,"(0.04, 0.02)",13.438037751289537,True
+Padilla-Llano et al. (2014),2,KRR,Last,"(0.04, 0.2)",13.686334596961963,False
+Padilla-Llano et al. (2014),2,MLP,Last,"((12,), 0.01)",13.535608508860385,False
+Padilla-Llano et al. (2014),2,MLP,Last,"((12,), 0.1)",13.826173856143837,False
+Padilla-Llano et al. (2014),2,MLP,Last,"((24, 12), 0.01)",13.354337643085985,True
+Padilla-Llano et al. (2014),2,MLP,Last,"((24, 12), 0.1)",13.35722021408713,False
+Padilla-Llano et al. (2014),2,Voce+KRR,Voce,"(0.005, 0.02)",15.381984634501528,False
+Padilla-Llano et al. (2014),2,Voce+KRR,Voce,"(0.005, 0.2)",17.25557478473632,False
+Padilla-Llano et al. (2014),2,Voce+KRR,Voce,"(0.015, 0.02)",13.78954465112254,True
+Padilla-Llano et al. (2014),2,Voce+KRR,Voce,"(0.015, 0.2)",14.701665928397102,False
+Padilla-Llano et al. (2014),2,Voce+KRR,Voce,"(0.04, 0.02)",13.886721322239413,False
+Padilla-Llano et al. (2014),2,Voce+KRR,Voce,"(0.04, 0.2)",13.934726832549732,False
+Padilla-Llano et al. (2014),2,Voce+MLP,Voce,"((12,), 0.01)",16.286298668465232,False
+Padilla-Llano et al. (2014),2,Voce+MLP,Voce,"((12,), 0.1)",16.179233959915436,True
+Padilla-Llano et al. (2014),2,Voce+MLP,Voce,"((24, 12), 0.01)",18.199509964549673,False
+Padilla-Llano et al. (2014),2,Voce+MLP,Voce,"((24, 12), 0.1)",17.159875174320867,False
+Padilla-Llano et al. (2014),2,Swift+KRR,Swift,"(0.005, 0.02)",20.56151228369153,False
+Padilla-Llano et al. (2014),2,Swift+KRR,Swift,"(0.005, 0.2)",18.27922229964628,False
+Padilla-Llano et al. (2014),2,Swift+KRR,Swift,"(0.015, 0.02)",17.4211034478803,False
+Padilla-Llano et al. (2014),2,Swift+KRR,Swift,"(0.015, 0.2)",17.400235818267983,False
+Padilla-Llano et al. (2014),2,Swift+KRR,Swift,"(0.04, 0.02)",16.984998844056896,False
+Padilla-Llano et al. (2014),2,Swift+KRR,Swift,"(0.04, 0.2)",16.6303696817643,True
+Padilla-Llano et al. (2014),2,Swift+MLP,Swift,"((12,), 0.01)",12.387516722487689,True
+Padilla-Llano et al. (2014),2,Swift+MLP,Swift,"((12,), 0.1)",12.594253216900428,False
+Padilla-Llano et al. (2014),2,Swift+MLP,Swift,"((24, 12), 0.01)",13.129416533761592,False
+Padilla-Llano et al. (2014),2,Swift+MLP,Swift,"((24, 12), 0.1)",12.956275931454277,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",14.976927229205447,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",19.124465842214356,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",14.959485372673848,True
+Padilla-Llano et al. (2014),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",16.34074373856611,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",15.85202580702339,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",15.66291007436782,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",16.729420666166185,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",16.830776793184814,False
+Padilla-Llano et al. (2014),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",15.413760216962023,True
+Padilla-Llano et al. (2014),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",15.556421597837042,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby,HS-200,"(2, 3000)",162.8140259208976,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby,HS-200,"(1, 3000)",52.19340415954791,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby,HS-200,"(2, 500)",85.0174266476216,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby,HS-200,"(2, 200)",44.69543264272138,True
+Padilla-Llano et al. (2016),2,KRR,Last,"(0.005, 0.02)",13.897953368028245,False
+Padilla-Llano et al. (2016),2,KRR,Last,"(0.005, 0.2)",15.000757893678951,False
+Padilla-Llano et al. (2016),2,KRR,Last,"(0.015, 0.02)",12.847145741008113,False
+Padilla-Llano et al. (2016),2,KRR,Last,"(0.015, 0.2)",14.088121466732256,False
+Padilla-Llano et al. (2016),2,KRR,Last,"(0.04, 0.02)",11.944179201412972,True
+Padilla-Llano et al. (2016),2,KRR,Last,"(0.04, 0.2)",12.957515446258949,False
+Padilla-Llano et al. (2016),2,MLP,Last,"((12,), 0.01)",11.74204425385608,False
+Padilla-Llano et al. (2016),2,MLP,Last,"((12,), 0.1)",11.957714602585972,False
+Padilla-Llano et al. (2016),2,MLP,Last,"((24, 12), 0.01)",10.486028838741682,False
+Padilla-Llano et al. (2016),2,MLP,Last,"((24, 12), 0.1)",10.350337496772816,True
+Padilla-Llano et al. (2016),2,Voce+KRR,Voce,"(0.005, 0.02)",13.323683389960651,False
+Padilla-Llano et al. (2016),2,Voce+KRR,Voce,"(0.005, 0.2)",15.091374819722931,False
+Padilla-Llano et al. (2016),2,Voce+KRR,Voce,"(0.015, 0.02)",12.339022957666229,False
+Padilla-Llano et al. (2016),2,Voce+KRR,Voce,"(0.015, 0.2)",13.847002615843552,False
+Padilla-Llano et al. (2016),2,Voce+KRR,Voce,"(0.04, 0.02)",12.061454234983344,True
+Padilla-Llano et al. (2016),2,Voce+KRR,Voce,"(0.04, 0.2)",13.338278105352451,False
+Padilla-Llano et al. (2016),2,Voce+MLP,Voce,"((12,), 0.01)",12.932939696221789,False
+Padilla-Llano et al. (2016),2,Voce+MLP,Voce,"((12,), 0.1)",12.895551972993704,False
+Padilla-Llano et al. (2016),2,Voce+MLP,Voce,"((24, 12), 0.01)",12.013844704515813,True
+Padilla-Llano et al. (2016),2,Voce+MLP,Voce,"((24, 12), 0.1)",12.292829616115146,False
+Padilla-Llano et al. (2016),2,Swift+KRR,Swift,"(0.005, 0.02)",12.919968124570609,False
+Padilla-Llano et al. (2016),2,Swift+KRR,Swift,"(0.005, 0.2)",14.894600841035608,False
+Padilla-Llano et al. (2016),2,Swift+KRR,Swift,"(0.015, 0.02)",12.196808294094778,False
+Padilla-Llano et al. (2016),2,Swift+KRR,Swift,"(0.015, 0.2)",12.979420511867769,False
+Padilla-Llano et al. (2016),2,Swift+KRR,Swift,"(0.04, 0.02)",11.649904790420944,True
+Padilla-Llano et al. (2016),2,Swift+KRR,Swift,"(0.04, 0.2)",12.967908628288395,False
+Padilla-Llano et al. (2016),2,Swift+MLP,Swift,"((12,), 0.01)",12.102639085043437,False
+Padilla-Llano et al. (2016),2,Swift+MLP,Swift,"((12,), 0.1)",12.057064379919941,False
+Padilla-Llano et al. (2016),2,Swift+MLP,Swift,"((24, 12), 0.01)",11.036758966732231,True
+Padilla-Llano et al. (2016),2,Swift+MLP,Swift,"((24, 12), 0.1)",11.471788914876738,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",14.178548957104796,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",15.750005095958382,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",13.070481042459527,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",14.614995183064188,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",12.69497153894389,True
+Padilla-Llano et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",13.505838567220781,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",12.995034920684908,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",12.924265183663724,False
+Padilla-Llano et al. (2016),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",11.5359074661442,True
+Padilla-Llano et al. (2016),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",11.632209014335352,False
+Peterman and Schafer (2014),2,Hockett-Sherby,HS-200,"(2, 3000)",152.11824984425235,False
+Peterman and Schafer (2014),2,Hockett-Sherby,HS-200,"(1, 3000)",55.0199942924843,False
+Peterman and Schafer (2014),2,Hockett-Sherby,HS-200,"(2, 500)",82.68626201661516,False
+Peterman and Schafer (2014),2,Hockett-Sherby,HS-200,"(2, 200)",45.639466765871944,True
+Peterman and Schafer (2014),2,KRR,Last,"(0.005, 0.02)",15.293775134214027,False
+Peterman and Schafer (2014),2,KRR,Last,"(0.005, 0.2)",14.468520676596299,False
+Peterman and Schafer (2014),2,KRR,Last,"(0.015, 0.02)",12.73639122756531,False
+Peterman and Schafer (2014),2,KRR,Last,"(0.015, 0.2)",13.188672890312764,False
+Peterman and Schafer (2014),2,KRR,Last,"(0.04, 0.02)",12.497739265004425,False
+Peterman and Schafer (2014),2,KRR,Last,"(0.04, 0.2)",12.188720132280682,True
+Peterman and Schafer (2014),2,MLP,Last,"((12,), 0.01)",11.96046885614414,False
+Peterman and Schafer (2014),2,MLP,Last,"((12,), 0.1)",11.829505347061112,False
+Peterman and Schafer (2014),2,MLP,Last,"((24, 12), 0.01)",10.93397304335646,False
+Peterman and Schafer (2014),2,MLP,Last,"((24, 12), 0.1)",10.913688294868416,True
+Peterman and Schafer (2014),2,Voce+KRR,Voce,"(0.005, 0.02)",12.75816383015718,False
+Peterman and Schafer (2014),2,Voce+KRR,Voce,"(0.005, 0.2)",16.472774128287536,False
+Peterman and Schafer (2014),2,Voce+KRR,Voce,"(0.015, 0.02)",12.16729287652076,True
+Peterman and Schafer (2014),2,Voce+KRR,Voce,"(0.015, 0.2)",13.483057433081093,False
+Peterman and Schafer (2014),2,Voce+KRR,Voce,"(0.04, 0.02)",12.904269093191273,False
+Peterman and Schafer (2014),2,Voce+KRR,Voce,"(0.04, 0.2)",13.031900849955345,False
+Peterman and Schafer (2014),2,Voce+MLP,Voce,"((12,), 0.01)",13.950921576919145,False
+Peterman and Schafer (2014),2,Voce+MLP,Voce,"((12,), 0.1)",13.790363790295396,True
+Peterman and Schafer (2014),2,Voce+MLP,Voce,"((24, 12), 0.01)",14.172662627004717,False
+Peterman and Schafer (2014),2,Voce+MLP,Voce,"((24, 12), 0.1)",14.090354839390255,False
+Peterman and Schafer (2014),2,Swift+KRR,Swift,"(0.005, 0.02)",16.241984399123446,False
+Peterman and Schafer (2014),2,Swift+KRR,Swift,"(0.005, 0.2)",16.258828784205424,False
+Peterman and Schafer (2014),2,Swift+KRR,Swift,"(0.015, 0.02)",15.35414783966443,False
+Peterman and Schafer (2014),2,Swift+KRR,Swift,"(0.015, 0.2)",15.1964812242394,False
+Peterman and Schafer (2014),2,Swift+KRR,Swift,"(0.04, 0.02)",15.744617770320547,False
+Peterman and Schafer (2014),2,Swift+KRR,Swift,"(0.04, 0.2)",14.944055428532968,True
+Peterman and Schafer (2014),2,Swift+MLP,Swift,"((12,), 0.01)",11.963290795863463,True
+Peterman and Schafer (2014),2,Swift+MLP,Swift,"((12,), 0.1)",12.25011701366931,False
+Peterman and Schafer (2014),2,Swift+MLP,Swift,"((24, 12), 0.01)",12.404142044466681,False
+Peterman and Schafer (2014),2,Swift+MLP,Swift,"((24, 12), 0.1)",12.029107708914976,False
+Peterman and Schafer (2014),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",14.159715847419248,True
+Peterman and Schafer (2014),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",16.388888912539063,False
+Peterman and Schafer (2014),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",14.739110006740546,False
+Peterman and Schafer (2014),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",14.416055526220935,False
+Peterman and Schafer (2014),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",14.995435255829952,False
+Peterman and Schafer (2014),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",14.206705232869476,False
+Peterman and Schafer (2014),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",13.034866217080545,True
+Peterman and Schafer (2014),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",13.039315702575287,False
+Peterman and Schafer (2014),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",13.607279109094868,False
+Peterman and Schafer (2014),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",13.237665473460382,False
+Tao et al. (2017),2,Hockett-Sherby,HS-200,"(2, 3000)",157.82488578629125,False
+Tao et al. (2017),2,Hockett-Sherby,HS-200,"(1, 3000)",53.68589746209175,False
+Tao et al. (2017),2,Hockett-Sherby,HS-200,"(2, 500)",84.52188419910223,False
+Tao et al. (2017),2,Hockett-Sherby,HS-200,"(2, 200)",44.52121923330466,True
+Tao et al. (2017),2,KRR,Last,"(0.005, 0.02)",14.796453013316555,False
+Tao et al. (2017),2,KRR,Last,"(0.005, 0.2)",14.977751297538966,False
+Tao et al. (2017),2,KRR,Last,"(0.015, 0.02)",15.032476535027744,False
+Tao et al. (2017),2,KRR,Last,"(0.015, 0.2)",14.800045805398216,False
+Tao et al. (2017),2,KRR,Last,"(0.04, 0.02)",14.077532405211702,True
+Tao et al. (2017),2,KRR,Last,"(0.04, 0.2)",14.13727609045956,False
+Tao et al. (2017),2,MLP,Last,"((12,), 0.01)",14.120055792140802,False
+Tao et al. (2017),2,MLP,Last,"((12,), 0.1)",14.226026053132296,False
+Tao et al. (2017),2,MLP,Last,"((24, 12), 0.01)",13.36401597892153,True
+Tao et al. (2017),2,MLP,Last,"((24, 12), 0.1)",13.440043954128155,False
+Tao et al. (2017),2,Voce+KRR,Voce,"(0.005, 0.02)",17.964208137944595,False
+Tao et al. (2017),2,Voce+KRR,Voce,"(0.005, 0.2)",18.708639032553094,False
+Tao et al. (2017),2,Voce+KRR,Voce,"(0.015, 0.02)",15.333526311200036,True
+Tao et al. (2017),2,Voce+KRR,Voce,"(0.015, 0.2)",16.083673840466158,False
+Tao et al. (2017),2,Voce+KRR,Voce,"(0.04, 0.02)",16.056794455821777,False
+Tao et al. (2017),2,Voce+KRR,Voce,"(0.04, 0.2)",15.627830467076484,False
+Tao et al. (2017),2,Voce+MLP,Voce,"((12,), 0.01)",14.914676726951916,False
+Tao et al. (2017),2,Voce+MLP,Voce,"((12,), 0.1)",15.048539726653633,False
+Tao et al. (2017),2,Voce+MLP,Voce,"((24, 12), 0.01)",14.442142487462231,True
+Tao et al. (2017),2,Voce+MLP,Voce,"((24, 12), 0.1)",14.901433708395968,False
+Tao et al. (2017),2,Swift+KRR,Swift,"(0.005, 0.02)",14.886754220382583,True
+Tao et al. (2017),2,Swift+KRR,Swift,"(0.005, 0.2)",15.897964498209939,False
+Tao et al. (2017),2,Swift+KRR,Swift,"(0.015, 0.02)",15.43585363823084,False
+Tao et al. (2017),2,Swift+KRR,Swift,"(0.015, 0.2)",15.336753121969219,False
+Tao et al. (2017),2,Swift+KRR,Swift,"(0.04, 0.02)",15.159748403642952,False
+Tao et al. (2017),2,Swift+KRR,Swift,"(0.04, 0.2)",14.901443609833665,False
+Tao et al. (2017),2,Swift+MLP,Swift,"((12,), 0.01)",14.078973175408613,False
+Tao et al. (2017),2,Swift+MLP,Swift,"((12,), 0.1)",13.689322769586926,False
+Tao et al. (2017),2,Swift+MLP,Swift,"((24, 12), 0.01)",13.12209832617759,False
+Tao et al. (2017),2,Swift+MLP,Swift,"((24, 12), 0.1)",12.87522963597888,True
+Tao et al. (2017),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",19.021965086111663,False
+Tao et al. (2017),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",18.50150860456242,False
+Tao et al. (2017),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",16.7477787020948,False
+Tao et al. (2017),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",16.319685123451617,False
+Tao et al. (2017),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",16.882733956485353,False
+Tao et al. (2017),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",15.984762713228392,True
+Tao et al. (2017),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",14.20115005161645,True
+Tao et al. (2017),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",14.54537109771838,False
+Tao et al. (2017),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",14.543105135588673,False
+Tao et al. (2017),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",14.90792224685024,False
+Torabian et al. (2016),2,Hockett-Sherby,HS-200,"(2, 3000)",160.41339434972784,False
+Torabian et al. (2016),2,Hockett-Sherby,HS-200,"(1, 3000)",55.74446577056191,False
+Torabian et al. (2016),2,Hockett-Sherby,HS-200,"(2, 500)",85.76341942286781,False
+Torabian et al. (2016),2,Hockett-Sherby,HS-200,"(2, 200)",45.352088094535816,True
+Torabian et al. (2016),2,KRR,Last,"(0.005, 0.02)",14.124154401260814,False
+Torabian et al. (2016),2,KRR,Last,"(0.005, 0.2)",14.83164620639173,False
+Torabian et al. (2016),2,KRR,Last,"(0.015, 0.02)",13.108040572490559,False
+Torabian et al. (2016),2,KRR,Last,"(0.015, 0.2)",13.527177970931733,False
+Torabian et al. (2016),2,KRR,Last,"(0.04, 0.02)",12.448009166124027,True
+Torabian et al. (2016),2,KRR,Last,"(0.04, 0.2)",12.884456087059165,False
+Torabian et al. (2016),2,MLP,Last,"((12,), 0.01)",11.666699352567983,False
+Torabian et al. (2016),2,MLP,Last,"((12,), 0.1)",11.591012497065872,False
+Torabian et al. (2016),2,MLP,Last,"((24, 12), 0.01)",11.913101669600303,False
+Torabian et al. (2016),2,MLP,Last,"((24, 12), 0.1)",11.4676263504621,True
+Torabian et al. (2016),2,Voce+KRR,Voce,"(0.005, 0.02)",16.129958058169223,False
+Torabian et al. (2016),2,Voce+KRR,Voce,"(0.005, 0.2)",17.19530701731379,False
+Torabian et al. (2016),2,Voce+KRR,Voce,"(0.015, 0.02)",13.137865966699184,True
+Torabian et al. (2016),2,Voce+KRR,Voce,"(0.015, 0.2)",14.095485959789453,False
+Torabian et al. (2016),2,Voce+KRR,Voce,"(0.04, 0.02)",13.27127898023976,False
+Torabian et al. (2016),2,Voce+KRR,Voce,"(0.04, 0.2)",13.693362814137938,False
+Torabian et al. (2016),2,Voce+MLP,Voce,"((12,), 0.01)",14.421593876023522,False
+Torabian et al. (2016),2,Voce+MLP,Voce,"((12,), 0.1)",14.372567938752523,False
+Torabian et al. (2016),2,Voce+MLP,Voce,"((24, 12), 0.01)",14.81668204061177,False
+Torabian et al. (2016),2,Voce+MLP,Voce,"((24, 12), 0.1)",14.222266788066879,True
+Torabian et al. (2016),2,Swift+KRR,Swift,"(0.005, 0.02)",13.025018515224119,True
+Torabian et al. (2016),2,Swift+KRR,Swift,"(0.005, 0.2)",15.85611620476021,False
+Torabian et al. (2016),2,Swift+KRR,Swift,"(0.015, 0.02)",15.261779298647905,False
+Torabian et al. (2016),2,Swift+KRR,Swift,"(0.015, 0.2)",15.41081959590611,False
+Torabian et al. (2016),2,Swift+KRR,Swift,"(0.04, 0.02)",15.322363811302695,False
+Torabian et al. (2016),2,Swift+KRR,Swift,"(0.04, 0.2)",15.159233022959718,False
+Torabian et al. (2016),2,Swift+MLP,Swift,"((12,), 0.01)",12.010573995613175,False
+Torabian et al. (2016),2,Swift+MLP,Swift,"((12,), 0.1)",11.761202406572975,False
+Torabian et al. (2016),2,Swift+MLP,Swift,"((24, 12), 0.01)",11.727498518404111,True
+Torabian et al. (2016),2,Swift+MLP,Swift,"((24, 12), 0.1)",11.816033059172957,False
+Torabian et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",17.738289500650033,False
+Torabian et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",17.18052838861327,False
+Torabian et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",15.3569627939952,False
+Torabian et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",14.972308190166569,False
+Torabian et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",14.61384405678406,False
+Torabian et al. (2016),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",14.542446970093062,True
+Torabian et al. (2016),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",14.190141696895386,False
+Torabian et al. (2016),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",13.882824078394709,True
+Torabian et al. (2016),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",14.079278901251902,False
+Torabian et al. (2016),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",14.21424266197026,False
+Xia et al. (2021),2,Hockett-Sherby,HS-200,"(2, 3000)",163.7801678159402,False
+Xia et al. (2021),2,Hockett-Sherby,HS-200,"(1, 3000)",56.41577598496028,False
+Xia et al. (2021),2,Hockett-Sherby,HS-200,"(2, 500)",86.85127112229192,False
+Xia et al. (2021),2,Hockett-Sherby,HS-200,"(2, 200)",42.766980166762316,True
+Xia et al. (2021),2,KRR,Last,"(0.005, 0.02)",13.40976275437364,False
+Xia et al. (2021),2,KRR,Last,"(0.005, 0.2)",14.40571484872338,False
+Xia et al. (2021),2,KRR,Last,"(0.015, 0.02)",12.166789633926705,False
+Xia et al. (2021),2,KRR,Last,"(0.015, 0.2)",12.936574117440426,False
+Xia et al. (2021),2,KRR,Last,"(0.04, 0.02)",12.420078060384226,False
+Xia et al. (2021),2,KRR,Last,"(0.04, 0.2)",12.100686408172022,True
+Xia et al. (2021),2,MLP,Last,"((12,), 0.01)",11.718334716326972,False
+Xia et al. (2021),2,MLP,Last,"((12,), 0.1)",11.712288444978917,False
+Xia et al. (2021),2,MLP,Last,"((24, 12), 0.01)",11.146416996525812,False
+Xia et al. (2021),2,MLP,Last,"((24, 12), 0.1)",11.102304289145449,True
+Xia et al. (2021),2,Voce+KRR,Voce,"(0.005, 0.02)",12.14911312782681,True
+Xia et al. (2021),2,Voce+KRR,Voce,"(0.005, 0.2)",14.304107817097444,False
+Xia et al. (2021),2,Voce+KRR,Voce,"(0.015, 0.02)",12.412951475151186,False
+Xia et al. (2021),2,Voce+KRR,Voce,"(0.015, 0.2)",12.475885108776328,False
+Xia et al. (2021),2,Voce+KRR,Voce,"(0.04, 0.02)",12.782015874557413,False
+Xia et al. (2021),2,Voce+KRR,Voce,"(0.04, 0.2)",12.863893171278265,False
+Xia et al. (2021),2,Voce+MLP,Voce,"((12,), 0.01)",12.008536805259896,False
+Xia et al. (2021),2,Voce+MLP,Voce,"((12,), 0.1)",12.00544033849117,True
+Xia et al. (2021),2,Voce+MLP,Voce,"((24, 12), 0.01)",12.494957077382441,False
+Xia et al. (2021),2,Voce+MLP,Voce,"((24, 12), 0.1)",12.247435298162102,False
+Xia et al. (2021),2,Swift+KRR,Swift,"(0.005, 0.02)",12.26741079601786,True
+Xia et al. (2021),2,Swift+KRR,Swift,"(0.005, 0.2)",14.016226759223796,False
+Xia et al. (2021),2,Swift+KRR,Swift,"(0.015, 0.02)",12.847229672143065,False
+Xia et al. (2021),2,Swift+KRR,Swift,"(0.015, 0.2)",12.677979390767975,False
+Xia et al. (2021),2,Swift+KRR,Swift,"(0.04, 0.02)",12.933610402437289,False
+Xia et al. (2021),2,Swift+KRR,Swift,"(0.04, 0.2)",13.1466173333618,False
+Xia et al. (2021),2,Swift+MLP,Swift,"((12,), 0.01)",11.762216049805632,False
+Xia et al. (2021),2,Swift+MLP,Swift,"((12,), 0.1)",11.727824860130955,True
+Xia et al. (2021),2,Swift+MLP,Swift,"((24, 12), 0.01)",12.081473194419535,False
+Xia et al. (2021),2,Swift+MLP,Swift,"((24, 12), 0.1)",11.900598768188937,False
+Xia et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",12.38582110261368,False
+Xia et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",13.413437837736714,False
+Xia et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",12.45805496031674,False
+Xia et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",12.038405046063469,True
+Xia et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",12.744652236656883,False
+Xia et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",12.05584786224975,False
+Xia et al. (2021),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",12.289426683150026,False
+Xia et al. (2021),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",12.09595207568369,False
+Xia et al. (2021),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",11.903376125111267,True
+Xia et al. (2021),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",11.951183131857023,False
+Yu and Schafer (2003),2,Hockett-Sherby,HS-200,"(2, 3000)",151.0613779784971,False
+Yu and Schafer (2003),2,Hockett-Sherby,HS-200,"(1, 3000)",57.6087950167311,False
+Yu and Schafer (2003),2,Hockett-Sherby,HS-200,"(2, 500)",83.68975012015294,False
+Yu and Schafer (2003),2,Hockett-Sherby,HS-200,"(2, 200)",49.09628432902475,True
+Yu and Schafer (2003),2,KRR,Last,"(0.005, 0.02)",13.905992140634345,False
+Yu and Schafer (2003),2,KRR,Last,"(0.005, 0.2)",14.843856233199519,False
+Yu and Schafer (2003),2,KRR,Last,"(0.015, 0.02)",13.196685353122078,False
+Yu and Schafer (2003),2,KRR,Last,"(0.015, 0.2)",14.237524665653408,False
+Yu and Schafer (2003),2,KRR,Last,"(0.04, 0.02)",12.367683586686688,True
+Yu and Schafer (2003),2,KRR,Last,"(0.04, 0.2)",13.094543594232192,False
+Yu and Schafer (2003),2,MLP,Last,"((12,), 0.01)",12.019999733866284,False
+Yu and Schafer (2003),2,MLP,Last,"((12,), 0.1)",12.131015070524159,False
+Yu and Schafer (2003),2,MLP,Last,"((24, 12), 0.01)",11.78886491279477,False
+Yu and Schafer (2003),2,MLP,Last,"((24, 12), 0.1)",11.686541335212468,True
+Yu and Schafer (2003),2,Voce+KRR,Voce,"(0.005, 0.02)",13.432652232196368,False
+Yu and Schafer (2003),2,Voce+KRR,Voce,"(0.005, 0.2)",15.371891655412828,False
+Yu and Schafer (2003),2,Voce+KRR,Voce,"(0.015, 0.02)",12.877008291138097,False
+Yu and Schafer (2003),2,Voce+KRR,Voce,"(0.015, 0.2)",13.893778115339668,False
+Yu and Schafer (2003),2,Voce+KRR,Voce,"(0.04, 0.02)",12.325452792594524,True
+Yu and Schafer (2003),2,Voce+KRR,Voce,"(0.04, 0.2)",13.028625535272738,False
+Yu and Schafer (2003),2,Voce+MLP,Voce,"((12,), 0.01)",12.901160462248756,True
+Yu and Schafer (2003),2,Voce+MLP,Voce,"((12,), 0.1)",13.09749732974516,False
+Yu and Schafer (2003),2,Voce+MLP,Voce,"((24, 12), 0.01)",13.213780153527695,False
+Yu and Schafer (2003),2,Voce+MLP,Voce,"((24, 12), 0.1)",12.991138282049057,False
+Yu and Schafer (2003),2,Swift+KRR,Swift,"(0.005, 0.02)",13.268754693608576,False
+Yu and Schafer (2003),2,Swift+KRR,Swift,"(0.005, 0.2)",15.501018675416308,False
+Yu and Schafer (2003),2,Swift+KRR,Swift,"(0.015, 0.02)",12.513830822503797,True
+Yu and Schafer (2003),2,Swift+KRR,Swift,"(0.015, 0.2)",13.515497366687807,False
+Yu and Schafer (2003),2,Swift+KRR,Swift,"(0.04, 0.02)",12.711185759168007,False
+Yu and Schafer (2003),2,Swift+KRR,Swift,"(0.04, 0.2)",13.47004576770749,False
+Yu and Schafer (2003),2,Swift+MLP,Swift,"((12,), 0.01)",12.467462127799063,False
+Yu and Schafer (2003),2,Swift+MLP,Swift,"((12,), 0.1)",12.618224214920023,False
+Yu and Schafer (2003),2,Swift+MLP,Swift,"((24, 12), 0.01)",12.650517915551086,False
+Yu and Schafer (2003),2,Swift+MLP,Swift,"((24, 12), 0.1)",12.345649635107852,True
+Yu and Schafer (2003),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",14.3822466376847,False
+Yu and Schafer (2003),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",15.933004192995165,False
+Yu and Schafer (2003),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",13.890223354605283,True
+Yu and Schafer (2003),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",14.903687228463692,False
+Yu and Schafer (2003),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",13.995596912867425,False
+Yu and Schafer (2003),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",14.281224490436307,False
+Yu and Schafer (2003),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",13.845118446366609,False
+Yu and Schafer (2003),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",13.74100564888069,True
+Yu and Schafer (2003),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",13.827042089813501,False
+Yu and Schafer (2003),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",13.919670361209842,False
+Zhang et al. (2021),2,Hockett-Sherby,HS-200,"(2, 3000)",159.7340868714012,False
+Zhang et al. (2021),2,Hockett-Sherby,HS-200,"(1, 3000)",54.58288677674187,False
+Zhang et al. (2021),2,Hockett-Sherby,HS-200,"(2, 500)",84.95903668844227,False
+Zhang et al. (2021),2,Hockett-Sherby,HS-200,"(2, 200)",44.76527237594087,True
+Zhang et al. (2021),2,KRR,Last,"(0.005, 0.02)",11.99433713850623,False
+Zhang et al. (2021),2,KRR,Last,"(0.005, 0.2)",13.451352594228931,False
+Zhang et al. (2021),2,KRR,Last,"(0.015, 0.02)",10.57367384119282,False
+Zhang et al. (2021),2,KRR,Last,"(0.015, 0.2)",12.253007678946153,False
+Zhang et al. (2021),2,KRR,Last,"(0.04, 0.02)",10.334123187516827,True
+Zhang et al. (2021),2,KRR,Last,"(0.04, 0.2)",10.749400764792485,False
+Zhang et al. (2021),2,MLP,Last,"((12,), 0.01)",10.224504298257163,False
+Zhang et al. (2021),2,MLP,Last,"((12,), 0.1)",10.197537223841945,False
+Zhang et al. (2021),2,MLP,Last,"((24, 12), 0.01)",9.533792113107994,False
+Zhang et al. (2021),2,MLP,Last,"((24, 12), 0.1)",9.239714482248251,True
+Zhang et al. (2021),2,Voce+KRR,Voce,"(0.005, 0.02)",11.207034449215547,False
+Zhang et al. (2021),2,Voce+KRR,Voce,"(0.005, 0.2)",13.584426283188181,False
+Zhang et al. (2021),2,Voce+KRR,Voce,"(0.015, 0.02)",10.065009276192187,True
+Zhang et al. (2021),2,Voce+KRR,Voce,"(0.015, 0.2)",11.749434663308875,False
+Zhang et al. (2021),2,Voce+KRR,Voce,"(0.04, 0.02)",10.54944608218096,False
+Zhang et al. (2021),2,Voce+KRR,Voce,"(0.04, 0.2)",10.828539570089971,False
+Zhang et al. (2021),2,Voce+MLP,Voce,"((12,), 0.01)",10.817272145705187,False
+Zhang et al. (2021),2,Voce+MLP,Voce,"((12,), 0.1)",10.765754158954872,True
+Zhang et al. (2021),2,Voce+MLP,Voce,"((24, 12), 0.01)",11.176187868604572,False
+Zhang et al. (2021),2,Voce+MLP,Voce,"((24, 12), 0.1)",10.856441187739327,False
+Zhang et al. (2021),2,Swift+KRR,Swift,"(0.005, 0.02)",10.760529904644118,False
+Zhang et al. (2021),2,Swift+KRR,Swift,"(0.005, 0.2)",13.643214175289213,False
+Zhang et al. (2021),2,Swift+KRR,Swift,"(0.015, 0.02)",9.930185943505045,True
+Zhang et al. (2021),2,Swift+KRR,Swift,"(0.015, 0.2)",11.450820415232227,False
+Zhang et al. (2021),2,Swift+KRR,Swift,"(0.04, 0.02)",10.61916479522019,False
+Zhang et al. (2021),2,Swift+KRR,Swift,"(0.04, 0.2)",11.086050153855338,False
+Zhang et al. (2021),2,Swift+MLP,Swift,"((12,), 0.01)",10.856908990017068,False
+Zhang et al. (2021),2,Swift+MLP,Swift,"((12,), 0.1)",10.826371339770365,False
+Zhang et al. (2021),2,Swift+MLP,Swift,"((24, 12), 0.01)",10.56979158515727,False
+Zhang et al. (2021),2,Swift+MLP,Swift,"((24, 12), 0.1)",10.241495474019382,True
+Zhang et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",11.891094246021602,False
+Zhang et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",13.74247975695101,False
+Zhang et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",10.848788207213492,True
+Zhang et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",12.489547824958445,False
+Zhang et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",11.543110637631976,False
+Zhang et al. (2021),2,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",11.960438915164573,False
+Zhang et al. (2021),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",11.12858015459786,False
+Zhang et al. (2021),2,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",11.11401179314746,False
+Zhang et al. (2021),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",10.734559483072552,False
+Zhang et al. (2021),2,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",10.484165679707347,True
+Ayhan & Schafer (2015),3,Hockett-Sherby,HS-200,"(2, 3000)",97.41188576247355,False
+Ayhan & Schafer (2015),3,Hockett-Sherby,HS-200,"(1, 3000)",48.756318844990844,False
+Ayhan & Schafer (2015),3,Hockett-Sherby,HS-200,"(2, 500)",62.04057025566828,False
+Ayhan & Schafer (2015),3,Hockett-Sherby,HS-200,"(2, 200)",35.32941528461377,True
+Ayhan & Schafer (2015),3,KRR,Last,"(0.005, 0.02)",8.757127519882667,False
+Ayhan & Schafer (2015),3,KRR,Last,"(0.005, 0.2)",9.973347545683483,False
+Ayhan & Schafer (2015),3,KRR,Last,"(0.015, 0.02)",8.402539714847618,False
+Ayhan & Schafer (2015),3,KRR,Last,"(0.015, 0.2)",9.175004079757192,False
+Ayhan & Schafer (2015),3,KRR,Last,"(0.04, 0.02)",8.293547971426397,True
+Ayhan & Schafer (2015),3,KRR,Last,"(0.04, 0.2)",8.531136166393708,False
+Ayhan & Schafer (2015),3,MLP,Last,"((12,), 0.01)",7.739706992374758,False
+Ayhan & Schafer (2015),3,MLP,Last,"((12,), 0.1)",7.757408105148535,False
+Ayhan & Schafer (2015),3,MLP,Last,"((24, 12), 0.01)",7.47803951063565,False
+Ayhan & Schafer (2015),3,MLP,Last,"((24, 12), 0.1)",7.469183861755844,True
+Ayhan & Schafer (2015),3,Voce+KRR,Voce,"(0.005, 0.02)",8.298159773860974,False
+Ayhan & Schafer (2015),3,Voce+KRR,Voce,"(0.005, 0.2)",9.970970553831208,False
+Ayhan & Schafer (2015),3,Voce+KRR,Voce,"(0.015, 0.02)",8.274042738062073,True
+Ayhan & Schafer (2015),3,Voce+KRR,Voce,"(0.015, 0.2)",8.817760771490814,False
+Ayhan & Schafer (2015),3,Voce+KRR,Voce,"(0.04, 0.02)",8.644426667147073,False
+Ayhan & Schafer (2015),3,Voce+KRR,Voce,"(0.04, 0.2)",8.933114027455304,False
+Ayhan & Schafer (2015),3,Voce+MLP,Voce,"((12,), 0.01)",8.928656387619805,False
+Ayhan & Schafer (2015),3,Voce+MLP,Voce,"((12,), 0.1)",8.767536634045364,False
+Ayhan & Schafer (2015),3,Voce+MLP,Voce,"((24, 12), 0.01)",8.745008972392743,False
+Ayhan & Schafer (2015),3,Voce+MLP,Voce,"((24, 12), 0.1)",8.47658467592839,True
+Ayhan & Schafer (2015),3,Swift+KRR,Swift,"(0.005, 0.02)",8.17109507153061,False
+Ayhan & Schafer (2015),3,Swift+KRR,Swift,"(0.005, 0.2)",9.574560673751241,False
+Ayhan & Schafer (2015),3,Swift+KRR,Swift,"(0.015, 0.02)",7.74604911590677,True
+Ayhan & Schafer (2015),3,Swift+KRR,Swift,"(0.015, 0.2)",8.091556537465861,False
+Ayhan & Schafer (2015),3,Swift+KRR,Swift,"(0.04, 0.02)",8.38202909206837,False
+Ayhan & Schafer (2015),3,Swift+KRR,Swift,"(0.04, 0.2)",8.171941281647202,False
+Ayhan & Schafer (2015),3,Swift+MLP,Swift,"((12,), 0.01)",8.8356883857455,False
+Ayhan & Schafer (2015),3,Swift+MLP,Swift,"((12,), 0.1)",8.391792966511552,False
+Ayhan & Schafer (2015),3,Swift+MLP,Swift,"((24, 12), 0.01)",8.69033491468012,False
+Ayhan & Schafer (2015),3,Swift+MLP,Swift,"((24, 12), 0.1)",8.23494417067332,True
+Ayhan & Schafer (2015),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",9.088901040486325,False
+Ayhan & Schafer (2015),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",10.405325428025023,False
+Ayhan & Schafer (2015),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",8.593690300124214,True
+Ayhan & Schafer (2015),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",9.76620058740118,False
+Ayhan & Schafer (2015),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",9.155484123567401,False
+Ayhan & Schafer (2015),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",9.530980723166248,False
+Ayhan & Schafer (2015),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",8.86679393711717,False
+Ayhan & Schafer (2015),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",8.799678473287873,False
+Ayhan & Schafer (2015),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",8.708749313243208,False
+Ayhan & Schafer (2015),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",8.603705327858503,True
+Ding (2022),3,Hockett-Sherby,HS-200,"(2, 3000)",94.46141670437287,False
+Ding (2022),3,Hockett-Sherby,HS-200,"(1, 3000)",49.68453447149823,False
+Ding (2022),3,Hockett-Sherby,HS-200,"(2, 500)",61.32556345071516,False
+Ding (2022),3,Hockett-Sherby,HS-200,"(2, 200)",35.44710916646306,True
+Ding (2022),3,KRR,Last,"(0.005, 0.02)",9.960201514783932,False
+Ding (2022),3,KRR,Last,"(0.005, 0.2)",10.151596155012346,False
+Ding (2022),3,KRR,Last,"(0.015, 0.02)",8.846644696808644,False
+Ding (2022),3,KRR,Last,"(0.015, 0.2)",9.438145113063813,False
+Ding (2022),3,KRR,Last,"(0.04, 0.02)",8.920498283633808,False
+Ding (2022),3,KRR,Last,"(0.04, 0.2)",8.781998059226606,True
+Ding (2022),3,MLP,Last,"((12,), 0.01)",7.900732402044741,False
+Ding (2022),3,MLP,Last,"((12,), 0.1)",7.894208355990892,False
+Ding (2022),3,MLP,Last,"((24, 12), 0.01)",7.344083957668544,False
+Ding (2022),3,MLP,Last,"((24, 12), 0.1)",7.279443496101514,True
+Ding (2022),3,Voce+KRR,Voce,"(0.005, 0.02)",10.30310990960821,True
+Ding (2022),3,Voce+KRR,Voce,"(0.005, 0.2)",12.715676341178748,False
+Ding (2022),3,Voce+KRR,Voce,"(0.015, 0.02)",10.548068226424022,False
+Ding (2022),3,Voce+KRR,Voce,"(0.015, 0.2)",10.799690308006067,False
+Ding (2022),3,Voce+KRR,Voce,"(0.04, 0.02)",10.776188787455538,False
+Ding (2022),3,Voce+KRR,Voce,"(0.04, 0.2)",10.529823194612932,False
+Ding (2022),3,Voce+MLP,Voce,"((12,), 0.01)",9.302793930305873,False
+Ding (2022),3,Voce+MLP,Voce,"((12,), 0.1)",9.202065233734242,True
+Ding (2022),3,Voce+MLP,Voce,"((24, 12), 0.01)",11.629209773927025,False
+Ding (2022),3,Voce+MLP,Voce,"((24, 12), 0.1)",11.438725522935375,False
+Ding (2022),3,Swift+KRR,Swift,"(0.005, 0.02)",8.567498382599664,False
+Ding (2022),3,Swift+KRR,Swift,"(0.005, 0.2)",9.958025169644198,False
+Ding (2022),3,Swift+KRR,Swift,"(0.015, 0.02)",8.165238943611577,True
+Ding (2022),3,Swift+KRR,Swift,"(0.015, 0.2)",8.7822421957243,False
+Ding (2022),3,Swift+KRR,Swift,"(0.04, 0.02)",9.11447464684614,False
+Ding (2022),3,Swift+KRR,Swift,"(0.04, 0.2)",8.465238025784297,False
+Ding (2022),3,Swift+MLP,Swift,"((12,), 0.01)",8.13877956325143,False
+Ding (2022),3,Swift+MLP,Swift,"((12,), 0.1)",8.001232686840952,True
+Ding (2022),3,Swift+MLP,Swift,"((24, 12), 0.01)",9.067606180591497,False
+Ding (2022),3,Swift+MLP,Swift,"((24, 12), 0.1)",9.364003304609826,False
+Ding (2022),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",9.461639015522332,True
+Ding (2022),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",11.063865178773726,False
+Ding (2022),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",10.701870131970116,False
+Ding (2022),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",10.39913306956859,False
+Ding (2022),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",10.420203566332852,False
+Ding (2022),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",10.105373565681589,False
+Ding (2022),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",10.314003290328206,False
+Ding (2022),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",10.222318724571014,False
+Ding (2022),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",8.721740883130535,False
+Ding (2022),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",8.605014992660506,True
+Fratamico et al. (2018a; b),3,Hockett-Sherby,HS-200,"(2, 3000)",96.19113269718977,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby,HS-200,"(1, 3000)",48.01518163262453,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby,HS-200,"(2, 500)",61.81108244858463,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby,HS-200,"(2, 200)",35.461360246149646,True
+Fratamico et al. (2018a; b),3,KRR,Last,"(0.005, 0.02)",9.320766796306666,False
+Fratamico et al. (2018a; b),3,KRR,Last,"(0.005, 0.2)",9.83082013592584,False
+Fratamico et al. (2018a; b),3,KRR,Last,"(0.015, 0.02)",8.984661392844583,False
+Fratamico et al. (2018a; b),3,KRR,Last,"(0.015, 0.2)",9.490727207179214,False
+Fratamico et al. (2018a; b),3,KRR,Last,"(0.04, 0.02)",8.937577576440727,False
+Fratamico et al. (2018a; b),3,KRR,Last,"(0.04, 0.2)",8.873751284647525,True
+Fratamico et al. (2018a; b),3,MLP,Last,"((12,), 0.01)",7.924547406837619,False
+Fratamico et al. (2018a; b),3,MLP,Last,"((12,), 0.1)",7.93328209235692,False
+Fratamico et al. (2018a; b),3,MLP,Last,"((24, 12), 0.01)",7.397062776422794,False
+Fratamico et al. (2018a; b),3,MLP,Last,"((24, 12), 0.1)",7.250179888332536,True
+Fratamico et al. (2018a; b),3,Voce+KRR,Voce,"(0.005, 0.02)",11.08133435463833,True
+Fratamico et al. (2018a; b),3,Voce+KRR,Voce,"(0.005, 0.2)",13.429602503385684,False
+Fratamico et al. (2018a; b),3,Voce+KRR,Voce,"(0.015, 0.02)",11.847320472156255,False
+Fratamico et al. (2018a; b),3,Voce+KRR,Voce,"(0.015, 0.2)",11.99635668301637,False
+Fratamico et al. (2018a; b),3,Voce+KRR,Voce,"(0.04, 0.02)",11.791169302261727,False
+Fratamico et al. (2018a; b),3,Voce+KRR,Voce,"(0.04, 0.2)",12.18726744847215,False
+Fratamico et al. (2018a; b),3,Voce+MLP,Voce,"((12,), 0.01)",12.055621920074804,False
+Fratamico et al. (2018a; b),3,Voce+MLP,Voce,"((12,), 0.1)",12.01645687052862,False
+Fratamico et al. (2018a; b),3,Voce+MLP,Voce,"((24, 12), 0.01)",12.314665654808339,False
+Fratamico et al. (2018a; b),3,Voce+MLP,Voce,"((24, 12), 0.1)",11.804530041207281,True
+Fratamico et al. (2018a; b),3,Swift+KRR,Swift,"(0.005, 0.02)",7.934887698287675,True
+Fratamico et al. (2018a; b),3,Swift+KRR,Swift,"(0.005, 0.2)",9.667385566394158,False
+Fratamico et al. (2018a; b),3,Swift+KRR,Swift,"(0.015, 0.02)",8.425009261077179,False
+Fratamico et al. (2018a; b),3,Swift+KRR,Swift,"(0.015, 0.2)",8.46346188764763,False
+Fratamico et al. (2018a; b),3,Swift+KRR,Swift,"(0.04, 0.02)",8.313433389667367,False
+Fratamico et al. (2018a; b),3,Swift+KRR,Swift,"(0.04, 0.2)",8.46339788994141,False
+Fratamico et al. (2018a; b),3,Swift+MLP,Swift,"((12,), 0.01)",8.637567065146822,False
+Fratamico et al. (2018a; b),3,Swift+MLP,Swift,"((12,), 0.1)",8.272709820183838,False
+Fratamico et al. (2018a; b),3,Swift+MLP,Swift,"((24, 12), 0.01)",8.383309359932227,False
+Fratamico et al. (2018a; b),3,Swift+MLP,Swift,"((24, 12), 0.1)",7.873202074930069,True
+Fratamico et al. (2018a; b),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",9.623270769821778,True
+Fratamico et al. (2018a; b),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",11.202955911615582,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",10.403670684875802,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",10.727792187191945,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",10.503945167835655,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",10.478647679239842,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",9.781498816649444,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",9.949247573206787,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",8.880278506356696,False
+Fratamico et al. (2018a; b),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",8.541739097944312,True
+Padilla-Llano et al. (2014),3,Hockett-Sherby,HS-200,"(2, 3000)",95.62257927556907,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby,HS-200,"(1, 3000)",43.33739973907312,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby,HS-200,"(2, 500)",61.18422889015707,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby,HS-200,"(2, 200)",34.88673919291759,True
+Padilla-Llano et al. (2014),3,KRR,Last,"(0.005, 0.02)",11.331696431149814,False
+Padilla-Llano et al. (2014),3,KRR,Last,"(0.005, 0.2)",10.47331894380393,False
+Padilla-Llano et al. (2014),3,KRR,Last,"(0.015, 0.02)",9.192052681791163,True
+Padilla-Llano et al. (2014),3,KRR,Last,"(0.015, 0.2)",9.585917455474465,False
+Padilla-Llano et al. (2014),3,KRR,Last,"(0.04, 0.02)",10.177429709072557,False
+Padilla-Llano et al. (2014),3,KRR,Last,"(0.04, 0.2)",9.555222159923032,False
+Padilla-Llano et al. (2014),3,MLP,Last,"((12,), 0.01)",8.824788478676693,False
+Padilla-Llano et al. (2014),3,MLP,Last,"((12,), 0.1)",8.84764868353098,False
+Padilla-Llano et al. (2014),3,MLP,Last,"((24, 12), 0.01)",8.224099497464271,False
+Padilla-Llano et al. (2014),3,MLP,Last,"((24, 12), 0.1)",8.05137599050821,True
+Padilla-Llano et al. (2014),3,Voce+KRR,Voce,"(0.005, 0.02)",10.457297500763536,True
+Padilla-Llano et al. (2014),3,Voce+KRR,Voce,"(0.005, 0.2)",13.903486643483793,False
+Padilla-Llano et al. (2014),3,Voce+KRR,Voce,"(0.015, 0.02)",12.717915062228236,False
+Padilla-Llano et al. (2014),3,Voce+KRR,Voce,"(0.015, 0.2)",11.787631220113854,False
+Padilla-Llano et al. (2014),3,Voce+KRR,Voce,"(0.04, 0.02)",12.480291276240825,False
+Padilla-Llano et al. (2014),3,Voce+KRR,Voce,"(0.04, 0.2)",11.802464914635877,False
+Padilla-Llano et al. (2014),3,Voce+MLP,Voce,"((12,), 0.01)",11.130733698977684,False
+Padilla-Llano et al. (2014),3,Voce+MLP,Voce,"((12,), 0.1)",10.956569400558617,True
+Padilla-Llano et al. (2014),3,Voce+MLP,Voce,"((24, 12), 0.01)",13.225543755884527,False
+Padilla-Llano et al. (2014),3,Voce+MLP,Voce,"((24, 12), 0.1)",12.547197230763812,False
+Padilla-Llano et al. (2014),3,Swift+KRR,Swift,"(0.005, 0.02)",9.829539034988743,False
+Padilla-Llano et al. (2014),3,Swift+KRR,Swift,"(0.005, 0.2)",10.879419427982095,False
+Padilla-Llano et al. (2014),3,Swift+KRR,Swift,"(0.015, 0.02)",9.427103940374941,False
+Padilla-Llano et al. (2014),3,Swift+KRR,Swift,"(0.015, 0.2)",9.426027283925478,False
+Padilla-Llano et al. (2014),3,Swift+KRR,Swift,"(0.04, 0.02)",10.68372629848772,False
+Padilla-Llano et al. (2014),3,Swift+KRR,Swift,"(0.04, 0.2)",9.348858738542875,True
+Padilla-Llano et al. (2014),3,Swift+MLP,Swift,"((12,), 0.01)",8.436445358234147,False
+Padilla-Llano et al. (2014),3,Swift+MLP,Swift,"((12,), 0.1)",8.218508107509065,True
+Padilla-Llano et al. (2014),3,Swift+MLP,Swift,"((24, 12), 0.01)",8.888735062783176,False
+Padilla-Llano et al. (2014),3,Swift+MLP,Swift,"((24, 12), 0.1)",8.745072243766584,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",9.180273480050316,True
+Padilla-Llano et al. (2014),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",11.439607181663131,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",11.388016726903556,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",11.094923968680138,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",12.450252937889626,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",11.42949974598882,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",10.348511634396198,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",10.425448334246287,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",10.705649242564535,False
+Padilla-Llano et al. (2014),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",9.894229233519525,True
+Padilla-Llano et al. (2016),3,Hockett-Sherby,HS-200,"(2, 3000)",77.62423824393048,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby,HS-200,"(1, 3000)",53.603113150324795,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby,HS-200,"(2, 500)",53.549448185570384,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby,HS-200,"(2, 200)",36.175470879980644,True
+Padilla-Llano et al. (2016),3,KRR,Last,"(0.005, 0.02)",8.688830345998793,False
+Padilla-Llano et al. (2016),3,KRR,Last,"(0.005, 0.2)",9.694511914182174,False
+Padilla-Llano et al. (2016),3,KRR,Last,"(0.015, 0.02)",8.05007508236857,False
+Padilla-Llano et al. (2016),3,KRR,Last,"(0.015, 0.2)",8.88727007195974,False
+Padilla-Llano et al. (2016),3,KRR,Last,"(0.04, 0.02)",6.994968923866937,True
+Padilla-Llano et al. (2016),3,KRR,Last,"(0.04, 0.2)",7.838265852965098,False
+Padilla-Llano et al. (2016),3,MLP,Last,"((12,), 0.01)",7.1448382012859435,False
+Padilla-Llano et al. (2016),3,MLP,Last,"((12,), 0.1)",7.160643027972218,False
+Padilla-Llano et al. (2016),3,MLP,Last,"((24, 12), 0.01)",6.651521896936092,False
+Padilla-Llano et al. (2016),3,MLP,Last,"((24, 12), 0.1)",6.623864133326197,True
+Padilla-Llano et al. (2016),3,Voce+KRR,Voce,"(0.005, 0.02)",7.897489581451669,False
+Padilla-Llano et al. (2016),3,Voce+KRR,Voce,"(0.005, 0.2)",9.63805101624383,False
+Padilla-Llano et al. (2016),3,Voce+KRR,Voce,"(0.015, 0.02)",7.719560934999366,False
+Padilla-Llano et al. (2016),3,Voce+KRR,Voce,"(0.015, 0.2)",8.449722611565157,False
+Padilla-Llano et al. (2016),3,Voce+KRR,Voce,"(0.04, 0.02)",7.525517179056711,True
+Padilla-Llano et al. (2016),3,Voce+KRR,Voce,"(0.04, 0.2)",8.32086373391048,False
+Padilla-Llano et al. (2016),3,Voce+MLP,Voce,"((12,), 0.01)",8.427362321502889,False
+Padilla-Llano et al. (2016),3,Voce+MLP,Voce,"((12,), 0.1)",8.256534907311728,False
+Padilla-Llano et al. (2016),3,Voce+MLP,Voce,"((24, 12), 0.01)",7.613590021719373,False
+Padilla-Llano et al. (2016),3,Voce+MLP,Voce,"((24, 12), 0.1)",7.442680834023839,True
+Padilla-Llano et al. (2016),3,Swift+KRR,Swift,"(0.005, 0.02)",7.83847004386014,False
+Padilla-Llano et al. (2016),3,Swift+KRR,Swift,"(0.005, 0.2)",9.237940031333528,False
+Padilla-Llano et al. (2016),3,Swift+KRR,Swift,"(0.015, 0.02)",7.175293399107837,False
+Padilla-Llano et al. (2016),3,Swift+KRR,Swift,"(0.015, 0.2)",7.543513252845254,False
+Padilla-Llano et al. (2016),3,Swift+KRR,Swift,"(0.04, 0.02)",6.539139485212661,True
+Padilla-Llano et al. (2016),3,Swift+KRR,Swift,"(0.04, 0.2)",7.143751106195213,False
+Padilla-Llano et al. (2016),3,Swift+MLP,Swift,"((12,), 0.01)",7.885122165910534,False
+Padilla-Llano et al. (2016),3,Swift+MLP,Swift,"((12,), 0.1)",7.840818326429674,False
+Padilla-Llano et al. (2016),3,Swift+MLP,Swift,"((24, 12), 0.01)",7.086305985084546,False
+Padilla-Llano et al. (2016),3,Swift+MLP,Swift,"((24, 12), 0.1)",6.9101318680788095,True
+Padilla-Llano et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",8.667899094555317,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",10.217324091879183,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",8.130090918927321,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",9.453112458335076,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",7.447196773261867,True
+Padilla-Llano et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",8.66325604668976,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",9.023400810795826,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",8.930457720670212,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",7.6411048503188415,False
+Padilla-Llano et al. (2016),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",7.585273994164286,True
+Peterman and Schafer (2014),3,Hockett-Sherby,HS-200,"(2, 3000)",94.35018794801523,False
+Peterman and Schafer (2014),3,Hockett-Sherby,HS-200,"(1, 3000)",48.616184839610234,False
+Peterman and Schafer (2014),3,Hockett-Sherby,HS-200,"(2, 500)",61.164382199910825,False
+Peterman and Schafer (2014),3,Hockett-Sherby,HS-200,"(2, 200)",35.67225551838423,True
+Peterman and Schafer (2014),3,KRR,Last,"(0.005, 0.02)",10.253182016751678,False
+Peterman and Schafer (2014),3,KRR,Last,"(0.005, 0.2)",10.20450409010714,False
+Peterman and Schafer (2014),3,KRR,Last,"(0.015, 0.02)",8.980244213365092,True
+Peterman and Schafer (2014),3,KRR,Last,"(0.015, 0.2)",9.645336377031493,False
+Peterman and Schafer (2014),3,KRR,Last,"(0.04, 0.02)",9.050806499335847,False
+Peterman and Schafer (2014),3,KRR,Last,"(0.04, 0.2)",9.002709646550592,False
+Peterman and Schafer (2014),3,MLP,Last,"((12,), 0.01)",8.005765009218333,False
+Peterman and Schafer (2014),3,MLP,Last,"((12,), 0.1)",8.00848511467384,False
+Peterman and Schafer (2014),3,MLP,Last,"((24, 12), 0.01)",7.248076979205895,False
+Peterman and Schafer (2014),3,MLP,Last,"((24, 12), 0.1)",7.179997539217612,True
+Peterman and Schafer (2014),3,Voce+KRR,Voce,"(0.005, 0.02)",10.646545599093784,True
+Peterman and Schafer (2014),3,Voce+KRR,Voce,"(0.005, 0.2)",13.422990032446105,False
+Peterman and Schafer (2014),3,Voce+KRR,Voce,"(0.015, 0.02)",11.044020488136027,False
+Peterman and Schafer (2014),3,Voce+KRR,Voce,"(0.015, 0.2)",11.313254295597641,False
+Peterman and Schafer (2014),3,Voce+KRR,Voce,"(0.04, 0.02)",11.162564337010656,False
+Peterman and Schafer (2014),3,Voce+KRR,Voce,"(0.04, 0.2)",11.012221902842695,False
+Peterman and Schafer (2014),3,Voce+MLP,Voce,"((12,), 0.01)",9.659388388994389,False
+Peterman and Schafer (2014),3,Voce+MLP,Voce,"((12,), 0.1)",9.55803968257681,True
+Peterman and Schafer (2014),3,Voce+MLP,Voce,"((24, 12), 0.01)",12.246749536090293,False
+Peterman and Schafer (2014),3,Voce+MLP,Voce,"((24, 12), 0.1)",11.99478180042666,False
+Peterman and Schafer (2014),3,Swift+KRR,Swift,"(0.005, 0.02)",8.673190692044455,False
+Peterman and Schafer (2014),3,Swift+KRR,Swift,"(0.005, 0.2)",10.178660136383044,False
+Peterman and Schafer (2014),3,Swift+KRR,Swift,"(0.015, 0.02)",8.206835090547948,True
+Peterman and Schafer (2014),3,Swift+KRR,Swift,"(0.015, 0.2)",8.959439666402242,False
+Peterman and Schafer (2014),3,Swift+KRR,Swift,"(0.04, 0.02)",9.096035411144165,False
+Peterman and Schafer (2014),3,Swift+KRR,Swift,"(0.04, 0.2)",8.627547786137754,False
+Peterman and Schafer (2014),3,Swift+MLP,Swift,"((12,), 0.01)",8.098840675438048,False
+Peterman and Schafer (2014),3,Swift+MLP,Swift,"((12,), 0.1)",7.9397108972633665,True
+Peterman and Schafer (2014),3,Swift+MLP,Swift,"((24, 12), 0.01)",9.315362584629687,False
+Peterman and Schafer (2014),3,Swift+MLP,Swift,"((24, 12), 0.1)",9.593837759713795,False
+Peterman and Schafer (2014),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",9.596568531163722,True
+Peterman and Schafer (2014),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",11.279326936146141,False
+Peterman and Schafer (2014),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",11.091286289435788,False
+Peterman and Schafer (2014),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",10.641180963909619,False
+Peterman and Schafer (2014),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",10.475664376183586,False
+Peterman and Schafer (2014),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",10.300411062843047,False
+Peterman and Schafer (2014),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",10.620362666537552,False
+Peterman and Schafer (2014),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",10.619561894327212,False
+Peterman and Schafer (2014),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",8.787916057713463,False
+Peterman and Schafer (2014),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",8.642650958228534,True
+Tao et al. (2017),3,Hockett-Sherby,HS-200,"(2, 3000)",94.82499924903959,False
+Tao et al. (2017),3,Hockett-Sherby,HS-200,"(1, 3000)",47.93790231354443,False
+Tao et al. (2017),3,Hockett-Sherby,HS-200,"(2, 500)",60.933938593274185,False
+Tao et al. (2017),3,Hockett-Sherby,HS-200,"(2, 200)",34.930912628531146,True
+Tao et al. (2017),3,KRR,Last,"(0.005, 0.02)",9.13008721129422,False
+Tao et al. (2017),3,KRR,Last,"(0.005, 0.2)",10.0152724610597,False
+Tao et al. (2017),3,KRR,Last,"(0.015, 0.02)",8.924281971077118,True
+Tao et al. (2017),3,KRR,Last,"(0.015, 0.2)",9.280243249273063,False
+Tao et al. (2017),3,KRR,Last,"(0.04, 0.02)",10.007621155323712,False
+Tao et al. (2017),3,KRR,Last,"(0.04, 0.2)",8.932857097895141,False
+Tao et al. (2017),3,MLP,Last,"((12,), 0.01)",7.795754137360503,False
+Tao et al. (2017),3,MLP,Last,"((12,), 0.1)",7.909681209889629,False
+Tao et al. (2017),3,MLP,Last,"((24, 12), 0.01)",7.764964435760051,False
+Tao et al. (2017),3,MLP,Last,"((24, 12), 0.1)",7.581575291052132,True
+Tao et al. (2017),3,Voce+KRR,Voce,"(0.005, 0.02)",11.344776766509963,True
+Tao et al. (2017),3,Voce+KRR,Voce,"(0.005, 0.2)",13.280396961504115,False
+Tao et al. (2017),3,Voce+KRR,Voce,"(0.015, 0.02)",12.045706676273912,False
+Tao et al. (2017),3,Voce+KRR,Voce,"(0.015, 0.2)",12.014343883130364,False
+Tao et al. (2017),3,Voce+KRR,Voce,"(0.04, 0.02)",13.567093210142897,False
+Tao et al. (2017),3,Voce+KRR,Voce,"(0.04, 0.2)",12.777121633276552,False
+Tao et al. (2017),3,Voce+MLP,Voce,"((12,), 0.01)",11.493332857274824,False
+Tao et al. (2017),3,Voce+MLP,Voce,"((12,), 0.1)",11.312727487280224,True
+Tao et al. (2017),3,Voce+MLP,Voce,"((24, 12), 0.01)",12.756913221698028,False
+Tao et al. (2017),3,Voce+MLP,Voce,"((24, 12), 0.1)",12.648010113715197,False
+Tao et al. (2017),3,Swift+KRR,Swift,"(0.005, 0.02)",7.880071696762875,True
+Tao et al. (2017),3,Swift+KRR,Swift,"(0.005, 0.2)",9.83448091485687,False
+Tao et al. (2017),3,Swift+KRR,Swift,"(0.015, 0.02)",8.593378436046539,False
+Tao et al. (2017),3,Swift+KRR,Swift,"(0.015, 0.2)",8.37158333387131,False
+Tao et al. (2017),3,Swift+KRR,Swift,"(0.04, 0.02)",10.310021935788951,False
+Tao et al. (2017),3,Swift+KRR,Swift,"(0.04, 0.2)",8.997729548676222,False
+Tao et al. (2017),3,Swift+MLP,Swift,"((12,), 0.01)",9.172177068539893,False
+Tao et al. (2017),3,Swift+MLP,Swift,"((12,), 0.1)",8.874242663219341,True
+Tao et al. (2017),3,Swift+MLP,Swift,"((24, 12), 0.01)",10.107519545653275,False
+Tao et al. (2017),3,Swift+MLP,Swift,"((24, 12), 0.1)",9.794314075773693,False
+Tao et al. (2017),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",8.75255946869772,True
+Tao et al. (2017),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",10.278817848514342,False
+Tao et al. (2017),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",10.078924484328025,False
+Tao et al. (2017),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",10.062786709965511,False
+Tao et al. (2017),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",11.664405168978147,False
+Tao et al. (2017),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",10.520113482070798,False
+Tao et al. (2017),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",10.33408462587468,False
+Tao et al. (2017),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",9.497723711719978,True
+Tao et al. (2017),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",10.41120984072167,False
+Tao et al. (2017),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",10.608852368270634,False
+Torabian et al. (2016),3,Hockett-Sherby,HS-200,"(2, 3000)",95.38806169711036,False
+Torabian et al. (2016),3,Hockett-Sherby,HS-200,"(1, 3000)",49.80640771901235,False
+Torabian et al. (2016),3,Hockett-Sherby,HS-200,"(2, 500)",61.72988727463459,False
+Torabian et al. (2016),3,Hockett-Sherby,HS-200,"(2, 200)",35.84828363478238,True
+Torabian et al. (2016),3,KRR,Last,"(0.005, 0.02)",10.102909645482317,False
+Torabian et al. (2016),3,KRR,Last,"(0.005, 0.2)",10.301115666257429,False
+Torabian et al. (2016),3,KRR,Last,"(0.015, 0.02)",9.288783780775715,False
+Torabian et al. (2016),3,KRR,Last,"(0.015, 0.2)",9.647195737413115,False
+Torabian et al. (2016),3,KRR,Last,"(0.04, 0.02)",8.768621001637593,True
+Torabian et al. (2016),3,KRR,Last,"(0.04, 0.2)",9.192018598030462,False
+Torabian et al. (2016),3,MLP,Last,"((12,), 0.01)",7.735421268446682,False
+Torabian et al. (2016),3,MLP,Last,"((12,), 0.1)",7.736679559686328,False
+Torabian et al. (2016),3,MLP,Last,"((24, 12), 0.01)",7.686976203935712,False
+Torabian et al. (2016),3,MLP,Last,"((24, 12), 0.1)",7.5422769546037856,True
+Torabian et al. (2016),3,Voce+KRR,Voce,"(0.005, 0.02)",9.961533849949443,True
+Torabian et al. (2016),3,Voce+KRR,Voce,"(0.005, 0.2)",13.296153760571547,False
+Torabian et al. (2016),3,Voce+KRR,Voce,"(0.015, 0.02)",10.969566135410197,False
+Torabian et al. (2016),3,Voce+KRR,Voce,"(0.015, 0.2)",11.420688939039426,False
+Torabian et al. (2016),3,Voce+KRR,Voce,"(0.04, 0.02)",10.9688596663393,False
+Torabian et al. (2016),3,Voce+KRR,Voce,"(0.04, 0.2)",11.155453066192594,False
+Torabian et al. (2016),3,Voce+MLP,Voce,"((12,), 0.01)",11.10060963926705,False
+Torabian et al. (2016),3,Voce+MLP,Voce,"((12,), 0.1)",11.36267350866023,False
+Torabian et al. (2016),3,Voce+MLP,Voce,"((24, 12), 0.01)",11.176425845801628,False
+Torabian et al. (2016),3,Voce+MLP,Voce,"((24, 12), 0.1)",11.070490059214118,True
+Torabian et al. (2016),3,Swift+KRR,Swift,"(0.005, 0.02)",9.068471589199373,False
+Torabian et al. (2016),3,Swift+KRR,Swift,"(0.005, 0.2)",10.445870422324818,False
+Torabian et al. (2016),3,Swift+KRR,Swift,"(0.015, 0.02)",8.351551749848333,False
+Torabian et al. (2016),3,Swift+KRR,Swift,"(0.015, 0.2)",8.990138413556235,False
+Torabian et al. (2016),3,Swift+KRR,Swift,"(0.04, 0.02)",8.52288378492376,False
+Torabian et al. (2016),3,Swift+KRR,Swift,"(0.04, 0.2)",8.319956558316921,True
+Torabian et al. (2016),3,Swift+MLP,Swift,"((12,), 0.01)",7.566178761971749,False
+Torabian et al. (2016),3,Swift+MLP,Swift,"((12,), 0.1)",7.498658871282606,True
+Torabian et al. (2016),3,Swift+MLP,Swift,"((24, 12), 0.01)",8.422081083779284,False
+Torabian et al. (2016),3,Swift+MLP,Swift,"((24, 12), 0.1)",8.482497341273048,False
+Torabian et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",9.386345474352476,True
+Torabian et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",10.922642500443217,False
+Torabian et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",10.963917796206118,False
+Torabian et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",10.407214398037809,False
+Torabian et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",10.028961504325633,False
+Torabian et al. (2016),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",10.284505699340162,False
+Torabian et al. (2016),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",9.51297282689701,False
+Torabian et al. (2016),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",9.373979069599887,False
+Torabian et al. (2016),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",9.169822390247097,True
+Torabian et al. (2016),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",9.172520118551668,False
+Xia et al. (2021),3,Hockett-Sherby,HS-200,"(2, 3000)",97.4906700527491,False
+Xia et al. (2021),3,Hockett-Sherby,HS-200,"(1, 3000)",50.83208930797831,False
+Xia et al. (2021),3,Hockett-Sherby,HS-200,"(2, 500)",62.605524418531374,False
+Xia et al. (2021),3,Hockett-Sherby,HS-200,"(2, 200)",33.72561453042516,True
+Xia et al. (2021),3,KRR,Last,"(0.005, 0.02)",8.50167631292767,False
+Xia et al. (2021),3,KRR,Last,"(0.005, 0.2)",9.96417471742441,False
+Xia et al. (2021),3,KRR,Last,"(0.015, 0.02)",8.43782627534788,True
+Xia et al. (2021),3,KRR,Last,"(0.015, 0.2)",8.638516324542783,False
+Xia et al. (2021),3,KRR,Last,"(0.04, 0.02)",9.489757940663294,False
+Xia et al. (2021),3,KRR,Last,"(0.04, 0.2)",8.4872349569344,False
+Xia et al. (2021),3,MLP,Last,"((12,), 0.01)",7.43088727196115,False
+Xia et al. (2021),3,MLP,Last,"((12,), 0.1)",7.443948278456262,False
+Xia et al. (2021),3,MLP,Last,"((24, 12), 0.01)",6.921655860053802,False
+Xia et al. (2021),3,MLP,Last,"((24, 12), 0.1)",6.866893658624295,True
+Xia et al. (2021),3,Voce+KRR,Voce,"(0.005, 0.02)",8.039406282480538,True
+Xia et al. (2021),3,Voce+KRR,Voce,"(0.005, 0.2)",10.144993266038677,False
+Xia et al. (2021),3,Voce+KRR,Voce,"(0.015, 0.02)",8.302964633472424,False
+Xia et al. (2021),3,Voce+KRR,Voce,"(0.015, 0.2)",8.663465429212215,False
+Xia et al. (2021),3,Voce+KRR,Voce,"(0.04, 0.02)",9.42424308133341,False
+Xia et al. (2021),3,Voce+KRR,Voce,"(0.04, 0.2)",8.739391722038647,False
+Xia et al. (2021),3,Voce+MLP,Voce,"((12,), 0.01)",7.596192965797421,False
+Xia et al. (2021),3,Voce+MLP,Voce,"((12,), 0.1)",7.556263878673434,True
+Xia et al. (2021),3,Voce+MLP,Voce,"((24, 12), 0.01)",8.58372060860553,False
+Xia et al. (2021),3,Voce+MLP,Voce,"((24, 12), 0.1)",8.448295235752767,False
+Xia et al. (2021),3,Swift+KRR,Swift,"(0.005, 0.02)",7.378616018697593,True
+Xia et al. (2021),3,Swift+KRR,Swift,"(0.005, 0.2)",9.451907581087307,False
+Xia et al. (2021),3,Swift+KRR,Swift,"(0.015, 0.02)",8.111648740164208,False
+Xia et al. (2021),3,Swift+KRR,Swift,"(0.015, 0.2)",8.175699508736814,False
+Xia et al. (2021),3,Swift+KRR,Swift,"(0.04, 0.02)",8.59676033422411,False
+Xia et al. (2021),3,Swift+KRR,Swift,"(0.04, 0.2)",8.27346693061742,False
+Xia et al. (2021),3,Swift+MLP,Swift,"((12,), 0.01)",7.359429836594644,False
+Xia et al. (2021),3,Swift+MLP,Swift,"((12,), 0.1)",7.280486951767929,True
+Xia et al. (2021),3,Swift+MLP,Swift,"((24, 12), 0.01)",7.9205762198456195,False
+Xia et al. (2021),3,Swift+MLP,Swift,"((24, 12), 0.1)",7.728526791047625,False
+Xia et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",8.197925537277477,True
+Xia et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",9.400774009503087,False
+Xia et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",9.119450933709222,False
+Xia et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",8.512889352871493,False
+Xia et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",9.477411630007534,False
+Xia et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",8.800379281197513,False
+Xia et al. (2021),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",8.326680008181295,False
+Xia et al. (2021),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",8.1639851315597,False
+Xia et al. (2021),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",7.745467285481636,False
+Xia et al. (2021),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",7.538936046429,True
+Yu and Schafer (2003),3,Hockett-Sherby,HS-200,"(2, 3000)",89.3729204116844,False
+Yu and Schafer (2003),3,Hockett-Sherby,HS-200,"(1, 3000)",50.10639363388026,False
+Yu and Schafer (2003),3,Hockett-Sherby,HS-200,"(2, 500)",60.16630963419055,False
+Yu and Schafer (2003),3,Hockett-Sherby,HS-200,"(2, 200)",38.20022922965655,True
+Yu and Schafer (2003),3,KRR,Last,"(0.005, 0.02)",8.596925489100734,False
+Yu and Schafer (2003),3,KRR,Last,"(0.005, 0.2)",9.842469384070728,False
+Yu and Schafer (2003),3,KRR,Last,"(0.015, 0.02)",8.685538700817546,False
+Yu and Schafer (2003),3,KRR,Last,"(0.015, 0.2)",8.964770669353527,False
+Yu and Schafer (2003),3,KRR,Last,"(0.04, 0.02)",8.143845397420268,True
+Yu and Schafer (2003),3,KRR,Last,"(0.04, 0.2)",8.614302767190733,False
+Yu and Schafer (2003),3,MLP,Last,"((12,), 0.01)",7.471977098479824,False
+Yu and Schafer (2003),3,MLP,Last,"((12,), 0.1)",7.507500798930879,False
+Yu and Schafer (2003),3,MLP,Last,"((24, 12), 0.01)",7.263649669180819,False
+Yu and Schafer (2003),3,MLP,Last,"((24, 12), 0.1)",7.261070549655677,True
+Yu and Schafer (2003),3,Voce+KRR,Voce,"(0.005, 0.02)",8.17012538664036,True
+Yu and Schafer (2003),3,Voce+KRR,Voce,"(0.005, 0.2)",10.237935281277338,False
+Yu and Schafer (2003),3,Voce+KRR,Voce,"(0.015, 0.02)",8.2008308698683,False
+Yu and Schafer (2003),3,Voce+KRR,Voce,"(0.015, 0.2)",8.724904514461121,False
+Yu and Schafer (2003),3,Voce+KRR,Voce,"(0.04, 0.02)",8.322288775907413,False
+Yu and Schafer (2003),3,Voce+KRR,Voce,"(0.04, 0.2)",8.510708454715791,False
+Yu and Schafer (2003),3,Voce+MLP,Voce,"((12,), 0.01)",8.145222975784069,False
+Yu and Schafer (2003),3,Voce+MLP,Voce,"((12,), 0.1)",8.202602380278584,False
+Yu and Schafer (2003),3,Voce+MLP,Voce,"((24, 12), 0.01)",7.808645409589291,False
+Yu and Schafer (2003),3,Voce+MLP,Voce,"((24, 12), 0.1)",7.727951952341086,True
+Yu and Schafer (2003),3,Swift+KRR,Swift,"(0.005, 0.02)",8.1452138491679,False
+Yu and Schafer (2003),3,Swift+KRR,Swift,"(0.005, 0.2)",9.95244557906275,False
+Yu and Schafer (2003),3,Swift+KRR,Swift,"(0.015, 0.02)",7.828591495264533,False
+Yu and Schafer (2003),3,Swift+KRR,Swift,"(0.015, 0.2)",8.085477266922114,False
+Yu and Schafer (2003),3,Swift+KRR,Swift,"(0.04, 0.02)",7.730290698326342,False
+Yu and Schafer (2003),3,Swift+KRR,Swift,"(0.04, 0.2)",7.6420661020025875,True
+Yu and Schafer (2003),3,Swift+MLP,Swift,"((12,), 0.01)",7.799001203327871,False
+Yu and Schafer (2003),3,Swift+MLP,Swift,"((12,), 0.1)",7.510141422657912,True
+Yu and Schafer (2003),3,Swift+MLP,Swift,"((24, 12), 0.01)",7.779081090202884,False
+Yu and Schafer (2003),3,Swift+MLP,Swift,"((24, 12), 0.1)",7.7250756197291786,False
+Yu and Schafer (2003),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",8.237235680683215,False
+Yu and Schafer (2003),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",9.734880560855688,False
+Yu and Schafer (2003),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",8.169108392495621,True
+Yu and Schafer (2003),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",8.968683153634696,False
+Yu and Schafer (2003),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",9.157295521144926,False
+Yu and Schafer (2003),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",8.822513710410629,False
+Yu and Schafer (2003),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",8.515037376852067,False
+Yu and Schafer (2003),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",8.584877563575736,False
+Yu and Schafer (2003),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",8.097992345880442,False
+Yu and Schafer (2003),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",7.980951230374611,True
+Zhang et al. (2021),3,Hockett-Sherby,HS-200,"(2, 3000)",89.87194294980549,False
+Zhang et al. (2021),3,Hockett-Sherby,HS-200,"(1, 3000)",50.07326738302099,False
+Zhang et al. (2021),3,Hockett-Sherby,HS-200,"(2, 500)",59.396654896901765,False
+Zhang et al. (2021),3,Hockett-Sherby,HS-200,"(2, 200)",36.54827244667703,True
+Zhang et al. (2021),3,KRR,Last,"(0.005, 0.02)",8.336972286598877,False
+Zhang et al. (2021),3,KRR,Last,"(0.005, 0.2)",9.667215715754029,False
+Zhang et al. (2021),3,KRR,Last,"(0.015, 0.02)",7.883983648589098,True
+Zhang et al. (2021),3,KRR,Last,"(0.015, 0.2)",8.678266878683745,False
+Zhang et al. (2021),3,KRR,Last,"(0.04, 0.02)",7.990628204746736,False
+Zhang et al. (2021),3,KRR,Last,"(0.04, 0.2)",8.031838804509194,False
+Zhang et al. (2021),3,MLP,Last,"((12,), 0.01)",7.275648532941119,False
+Zhang et al. (2021),3,MLP,Last,"((12,), 0.1)",7.277082126887556,False
+Zhang et al. (2021),3,MLP,Last,"((24, 12), 0.01)",6.83637527739349,False
+Zhang et al. (2021),3,MLP,Last,"((24, 12), 0.1)",6.706792202957485,True
+Zhang et al. (2021),3,Voce+KRR,Voce,"(0.005, 0.02)",7.9964965009236515,False
+Zhang et al. (2021),3,Voce+KRR,Voce,"(0.005, 0.2)",9.778515248450171,False
+Zhang et al. (2021),3,Voce+KRR,Voce,"(0.015, 0.02)",7.530782226621983,True
+Zhang et al. (2021),3,Voce+KRR,Voce,"(0.015, 0.2)",8.4693578690577,False
+Zhang et al. (2021),3,Voce+KRR,Voce,"(0.04, 0.02)",8.111255246809764,False
+Zhang et al. (2021),3,Voce+KRR,Voce,"(0.04, 0.2)",8.345583408145083,False
+Zhang et al. (2021),3,Voce+MLP,Voce,"((12,), 0.01)",7.704959823675165,False
+Zhang et al. (2021),3,Voce+MLP,Voce,"((12,), 0.1)",7.6327518623046275,False
+Zhang et al. (2021),3,Voce+MLP,Voce,"((24, 12), 0.01)",7.743681082718597,False
+Zhang et al. (2021),3,Voce+MLP,Voce,"((24, 12), 0.1)",7.599965014833707,True
+Zhang et al. (2021),3,Swift+KRR,Swift,"(0.005, 0.02)",7.852815172352909,False
+Zhang et al. (2021),3,Swift+KRR,Swift,"(0.005, 0.2)",9.626927923856389,False
+Zhang et al. (2021),3,Swift+KRR,Swift,"(0.015, 0.02)",7.201796688211849,True
+Zhang et al. (2021),3,Swift+KRR,Swift,"(0.015, 0.2)",7.941899557884117,False
+Zhang et al. (2021),3,Swift+KRR,Swift,"(0.04, 0.02)",7.585755364132717,False
+Zhang et al. (2021),3,Swift+KRR,Swift,"(0.04, 0.2)",7.691912454081102,False
+Zhang et al. (2021),3,Swift+MLP,Swift,"((12,), 0.01)",8.233456010802364,False
+Zhang et al. (2021),3,Swift+MLP,Swift,"((12,), 0.1)",8.05291641136441,False
+Zhang et al. (2021),3,Swift+MLP,Swift,"((24, 12), 0.01)",7.5650701550075885,False
+Zhang et al. (2021),3,Swift+MLP,Swift,"((24, 12), 0.1)",7.168141004382397,True
+Zhang et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",8.523562569834745,False
+Zhang et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",9.92886957205522,False
+Zhang et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",8.114976192001636,True
+Zhang et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",9.166738783903984,False
+Zhang et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",9.012203183114208,False
+Zhang et al. (2021),3,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",9.108841176335893,False
+Zhang et al. (2021),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",8.69204412310473,False
+Zhang et al. (2021),3,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",8.423478590663473,False
+Zhang et al. (2021),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",8.005610202080623,False
+Zhang et al. (2021),3,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",7.80793048892943,True
+Ayhan & Schafer (2015),4,Hockett-Sherby,HS-200,"(2, 3000)",55.346745499895086,False
+Ayhan & Schafer (2015),4,Hockett-Sherby,HS-200,"(1, 3000)",44.11971448330523,False
+Ayhan & Schafer (2015),4,Hockett-Sherby,HS-200,"(2, 500)",46.54033726414669,False
+Ayhan & Schafer (2015),4,Hockett-Sherby,HS-200,"(2, 200)",38.60350879711641,True
+Ayhan & Schafer (2015),4,KRR,Last,"(0.005, 0.02)",7.4250788409256625,False
+Ayhan & Schafer (2015),4,KRR,Last,"(0.005, 0.2)",8.61280410498775,False
+Ayhan & Schafer (2015),4,KRR,Last,"(0.015, 0.02)",6.820606630197724,False
+Ayhan & Schafer (2015),4,KRR,Last,"(0.015, 0.2)",7.374127584931817,False
+Ayhan & Schafer (2015),4,KRR,Last,"(0.04, 0.02)",5.970776143192178,True
+Ayhan & Schafer (2015),4,KRR,Last,"(0.04, 0.2)",6.598280129589591,False
+Ayhan & Schafer (2015),4,MLP,Last,"((12,), 0.01)",6.212705113943091,False
+Ayhan & Schafer (2015),4,MLP,Last,"((12,), 0.1)",6.244596024855394,False
+Ayhan & Schafer (2015),4,MLP,Last,"((24, 12), 0.01)",5.13310769692065,False
+Ayhan & Schafer (2015),4,MLP,Last,"((24, 12), 0.1)",5.117977185025687,True
+Ayhan & Schafer (2015),4,Voce+KRR,Voce,"(0.005, 0.02)",6.830147040665282,False
+Ayhan & Schafer (2015),4,Voce+KRR,Voce,"(0.005, 0.2)",8.662924285685673,False
+Ayhan & Schafer (2015),4,Voce+KRR,Voce,"(0.015, 0.02)",6.713278754164779,False
+Ayhan & Schafer (2015),4,Voce+KRR,Voce,"(0.015, 0.2)",7.1657012028858125,False
+Ayhan & Schafer (2015),4,Voce+KRR,Voce,"(0.04, 0.02)",6.227675906466409,True
+Ayhan & Schafer (2015),4,Voce+KRR,Voce,"(0.04, 0.2)",6.669029958488522,False
+Ayhan & Schafer (2015),4,Voce+MLP,Voce,"((12,), 0.01)",7.110382650667526,False
+Ayhan & Schafer (2015),4,Voce+MLP,Voce,"((12,), 0.1)",6.880267657320006,False
+Ayhan & Schafer (2015),4,Voce+MLP,Voce,"((24, 12), 0.01)",6.417885580683776,True
+Ayhan & Schafer (2015),4,Voce+MLP,Voce,"((24, 12), 0.1)",6.596092060144188,False
+Ayhan & Schafer (2015),4,Swift+KRR,Swift,"(0.005, 0.02)",6.898692394373474,False
+Ayhan & Schafer (2015),4,Swift+KRR,Swift,"(0.005, 0.2)",8.361523088955755,False
+Ayhan & Schafer (2015),4,Swift+KRR,Swift,"(0.015, 0.02)",5.911101033400629,False
+Ayhan & Schafer (2015),4,Swift+KRR,Swift,"(0.015, 0.2)",6.4002819544835745,False
+Ayhan & Schafer (2015),4,Swift+KRR,Swift,"(0.04, 0.02)",5.5387569121936435,True
+Ayhan & Schafer (2015),4,Swift+KRR,Swift,"(0.04, 0.2)",5.820104839916601,False
+Ayhan & Schafer (2015),4,Swift+MLP,Swift,"((12,), 0.01)",6.4390806609278295,False
+Ayhan & Schafer (2015),4,Swift+MLP,Swift,"((12,), 0.1)",6.345449001969254,False
+Ayhan & Schafer (2015),4,Swift+MLP,Swift,"((24, 12), 0.01)",5.864778231132503,False
+Ayhan & Schafer (2015),4,Swift+MLP,Swift,"((24, 12), 0.1)",5.833880823751487,True
+Ayhan & Schafer (2015),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",7.193918673375089,False
+Ayhan & Schafer (2015),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",9.160984760237287,False
+Ayhan & Schafer (2015),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",6.972178301075085,False
+Ayhan & Schafer (2015),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",8.150242157732773,False
+Ayhan & Schafer (2015),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",5.930895571951898,True
+Ayhan & Schafer (2015),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",7.471904827597691,False
+Ayhan & Schafer (2015),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",7.434735937783837,False
+Ayhan & Schafer (2015),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",7.3310441194115015,False
+Ayhan & Schafer (2015),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",6.0841854977945875,True
+Ayhan & Schafer (2015),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",6.096170172732588,False
+Ding (2022),4,Hockett-Sherby,HS-200,"(2, 3000)",57.80958577786552,False
+Ding (2022),4,Hockett-Sherby,HS-200,"(1, 3000)",43.24675804566368,False
+Ding (2022),4,Hockett-Sherby,HS-200,"(2, 500)",47.873659913228515,False
+Ding (2022),4,Hockett-Sherby,HS-200,"(2, 200)",38.34452792486663,True
+Ding (2022),4,KRR,Last,"(0.005, 0.02)",9.714401913741957,False
+Ding (2022),4,KRR,Last,"(0.005, 0.2)",8.607282316803538,False
+Ding (2022),4,KRR,Last,"(0.015, 0.02)",7.313630271943411,False
+Ding (2022),4,KRR,Last,"(0.015, 0.2)",7.8141531812635785,False
+Ding (2022),4,KRR,Last,"(0.04, 0.02)",6.4750956012296585,True
+Ding (2022),4,KRR,Last,"(0.04, 0.2)",7.106085899276425,False
+Ding (2022),4,MLP,Last,"((12,), 0.01)",7.161311863463823,False
+Ding (2022),4,MLP,Last,"((12,), 0.1)",7.092678853743754,False
+Ding (2022),4,MLP,Last,"((24, 12), 0.01)",5.534356217445839,False
+Ding (2022),4,MLP,Last,"((24, 12), 0.1)",5.49213675784256,True
+Ding (2022),4,Voce+KRR,Voce,"(0.005, 0.02)",7.204245824314466,True
+Ding (2022),4,Voce+KRR,Voce,"(0.005, 0.2)",10.50828606308274,False
+Ding (2022),4,Voce+KRR,Voce,"(0.015, 0.02)",8.253909901814072,False
+Ding (2022),4,Voce+KRR,Voce,"(0.015, 0.2)",8.558043674448758,False
+Ding (2022),4,Voce+KRR,Voce,"(0.04, 0.02)",7.651032065593266,False
+Ding (2022),4,Voce+KRR,Voce,"(0.04, 0.2)",8.000733941103409,False
+Ding (2022),4,Voce+MLP,Voce,"((12,), 0.01)",9.42088551615747,False
+Ding (2022),4,Voce+MLP,Voce,"((12,), 0.1)",9.056335868964615,False
+Ding (2022),4,Voce+MLP,Voce,"((24, 12), 0.01)",8.523678684415163,False
+Ding (2022),4,Voce+MLP,Voce,"((24, 12), 0.1)",8.230524342769916,True
+Ding (2022),4,Swift+KRR,Swift,"(0.005, 0.02)",8.206369276113136,False
+Ding (2022),4,Swift+KRR,Swift,"(0.005, 0.2)",8.403110821505155,False
+Ding (2022),4,Swift+KRR,Swift,"(0.015, 0.02)",6.344987044289403,False
+Ding (2022),4,Swift+KRR,Swift,"(0.015, 0.2)",6.805882571814765,False
+Ding (2022),4,Swift+KRR,Swift,"(0.04, 0.02)",6.1399491170827565,True
+Ding (2022),4,Swift+KRR,Swift,"(0.04, 0.2)",6.176919564319335,False
+Ding (2022),4,Swift+MLP,Swift,"((12,), 0.01)",6.257199818678706,False
+Ding (2022),4,Swift+MLP,Swift,"((12,), 0.1)",6.493075259922152,False
+Ding (2022),4,Swift+MLP,Swift,"((24, 12), 0.01)",6.134638905447759,True
+Ding (2022),4,Swift+MLP,Swift,"((24, 12), 0.1)",6.4319279346825855,False
+Ding (2022),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",8.42511526043654,False
+Ding (2022),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",9.320752101148264,False
+Ding (2022),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",8.039081605782556,False
+Ding (2022),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",8.369384932169398,False
+Ding (2022),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",6.710360031409739,True
+Ding (2022),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",7.8023499514959145,False
+Ding (2022),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",7.845664535256912,False
+Ding (2022),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",7.6182868931714145,False
+Ding (2022),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",6.591729833217537,True
+Ding (2022),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",6.6206051149379395,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby,HS-200,"(2, 3000)",54.647282819216855,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby,HS-200,"(1, 3000)",42.73293279109811,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby,HS-200,"(2, 500)",46.29771718801627,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby,HS-200,"(2, 200)",39.18047297197279,True
+Fratamico et al. (2018a; b),4,KRR,Last,"(0.005, 0.02)",7.6785069143498434,False
+Fratamico et al. (2018a; b),4,KRR,Last,"(0.005, 0.2)",8.462079086062536,False
+Fratamico et al. (2018a; b),4,KRR,Last,"(0.015, 0.02)",7.455766929794811,False
+Fratamico et al. (2018a; b),4,KRR,Last,"(0.015, 0.2)",7.9229197738040735,False
+Fratamico et al. (2018a; b),4,KRR,Last,"(0.04, 0.02)",6.622910847360642,True
+Fratamico et al. (2018a; b),4,KRR,Last,"(0.04, 0.2)",7.127985043872301,False
+Fratamico et al. (2018a; b),4,MLP,Last,"((12,), 0.01)",6.805239254544306,False
+Fratamico et al. (2018a; b),4,MLP,Last,"((12,), 0.1)",6.852249889747641,False
+Fratamico et al. (2018a; b),4,MLP,Last,"((24, 12), 0.01)",5.757124099016731,True
+Fratamico et al. (2018a; b),4,MLP,Last,"((24, 12), 0.1)",5.7935604567799075,False
+Fratamico et al. (2018a; b),4,Voce+KRR,Voce,"(0.005, 0.02)",9.154341270763823,False
+Fratamico et al. (2018a; b),4,Voce+KRR,Voce,"(0.005, 0.2)",12.12276642551348,False
+Fratamico et al. (2018a; b),4,Voce+KRR,Voce,"(0.015, 0.02)",8.806952212558672,False
+Fratamico et al. (2018a; b),4,Voce+KRR,Voce,"(0.015, 0.2)",9.201476985175805,False
+Fratamico et al. (2018a; b),4,Voce+KRR,Voce,"(0.04, 0.02)",8.338900608059927,True
+Fratamico et al. (2018a; b),4,Voce+KRR,Voce,"(0.04, 0.2)",8.78774419605392,False
+Fratamico et al. (2018a; b),4,Voce+MLP,Voce,"((12,), 0.01)",10.495601211268495,False
+Fratamico et al. (2018a; b),4,Voce+MLP,Voce,"((12,), 0.1)",10.231824303711177,False
+Fratamico et al. (2018a; b),4,Voce+MLP,Voce,"((24, 12), 0.01)",8.57323170686524,True
+Fratamico et al. (2018a; b),4,Voce+MLP,Voce,"((24, 12), 0.1)",8.79508200685895,False
+Fratamico et al. (2018a; b),4,Swift+KRR,Swift,"(0.005, 0.02)",6.195142145314321,False
+Fratamico et al. (2018a; b),4,Swift+KRR,Swift,"(0.005, 0.2)",8.601416868946108,False
+Fratamico et al. (2018a; b),4,Swift+KRR,Swift,"(0.015, 0.02)",6.115846582234359,False
+Fratamico et al. (2018a; b),4,Swift+KRR,Swift,"(0.015, 0.2)",6.429740449302099,False
+Fratamico et al. (2018a; b),4,Swift+KRR,Swift,"(0.04, 0.02)",5.649338180126689,True
+Fratamico et al. (2018a; b),4,Swift+KRR,Swift,"(0.04, 0.2)",5.914857368428795,False
+Fratamico et al. (2018a; b),4,Swift+MLP,Swift,"((12,), 0.01)",6.727509690625685,False
+Fratamico et al. (2018a; b),4,Swift+MLP,Swift,"((12,), 0.1)",6.808373010456605,False
+Fratamico et al. (2018a; b),4,Swift+MLP,Swift,"((24, 12), 0.01)",5.808108620445741,False
+Fratamico et al. (2018a; b),4,Swift+MLP,Swift,"((24, 12), 0.1)",5.753282186359314,True
+Fratamico et al. (2018a; b),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",7.3519973204229885,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",10.155021937141484,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",7.389304579581576,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",7.997175413516141,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",6.9862018535112895,True
+Fratamico et al. (2018a; b),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",7.5420822143672925,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",8.006625222147976,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",7.772808287329386,False
+Fratamico et al. (2018a; b),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",6.630756115774594,True
+Fratamico et al. (2018a; b),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",6.68171924122028,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby,HS-200,"(2, 3000)",58.35105047087316,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby,HS-200,"(1, 3000)",39.149392202592864,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby,HS-200,"(2, 500)",47.0177255369932,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby,HS-200,"(2, 200)",36.64633129941955,True
+Padilla-Llano et al. (2014),4,KRR,Last,"(0.005, 0.02)",11.529766216599283,False
+Padilla-Llano et al. (2014),4,KRR,Last,"(0.005, 0.2)",9.3560829099891,False
+Padilla-Llano et al. (2014),4,KRR,Last,"(0.015, 0.02)",7.540091033643233,False
+Padilla-Llano et al. (2014),4,KRR,Last,"(0.015, 0.2)",8.746200101694033,False
+Padilla-Llano et al. (2014),4,KRR,Last,"(0.04, 0.02)",7.47661332097342,True
+Padilla-Llano et al. (2014),4,KRR,Last,"(0.04, 0.2)",7.704406172169016,False
+Padilla-Llano et al. (2014),4,MLP,Last,"((12,), 0.01)",7.478205846187019,False
+Padilla-Llano et al. (2014),4,MLP,Last,"((12,), 0.1)",7.48573922029267,False
+Padilla-Llano et al. (2014),4,MLP,Last,"((24, 12), 0.01)",5.859900281224793,True
+Padilla-Llano et al. (2014),4,MLP,Last,"((24, 12), 0.1)",5.92603051457972,False
+Padilla-Llano et al. (2014),4,Voce+KRR,Voce,"(0.005, 0.02)",8.401104139166213,True
+Padilla-Llano et al. (2014),4,Voce+KRR,Voce,"(0.005, 0.2)",11.822373925461585,False
+Padilla-Llano et al. (2014),4,Voce+KRR,Voce,"(0.015, 0.02)",9.797742273869197,False
+Padilla-Llano et al. (2014),4,Voce+KRR,Voce,"(0.015, 0.2)",9.985260093035413,False
+Padilla-Llano et al. (2014),4,Voce+KRR,Voce,"(0.04, 0.02)",8.973665127183523,False
+Padilla-Llano et al. (2014),4,Voce+KRR,Voce,"(0.04, 0.2)",9.397355667803089,False
+Padilla-Llano et al. (2014),4,Voce+MLP,Voce,"((12,), 0.01)",9.77190809792631,False
+Padilla-Llano et al. (2014),4,Voce+MLP,Voce,"((12,), 0.1)",9.8659809974941,False
+Padilla-Llano et al. (2014),4,Voce+MLP,Voce,"((24, 12), 0.01)",9.444739825945717,True
+Padilla-Llano et al. (2014),4,Voce+MLP,Voce,"((24, 12), 0.1)",9.510211799762963,False
+Padilla-Llano et al. (2014),4,Swift+KRR,Swift,"(0.005, 0.02)",9.837999694121654,False
+Padilla-Llano et al. (2014),4,Swift+KRR,Swift,"(0.005, 0.2)",9.363119718926846,False
+Padilla-Llano et al. (2014),4,Swift+KRR,Swift,"(0.015, 0.02)",6.8277225473066485,False
+Padilla-Llano et al. (2014),4,Swift+KRR,Swift,"(0.015, 0.2)",7.600915636967238,False
+Padilla-Llano et al. (2014),4,Swift+KRR,Swift,"(0.04, 0.02)",6.924249141204876,False
+Padilla-Llano et al. (2014),4,Swift+KRR,Swift,"(0.04, 0.2)",6.713402243474851,True
+Padilla-Llano et al. (2014),4,Swift+MLP,Swift,"((12,), 0.01)",6.755643318633778,False
+Padilla-Llano et al. (2014),4,Swift+MLP,Swift,"((12,), 0.1)",6.6957450309634545,False
+Padilla-Llano et al. (2014),4,Swift+MLP,Swift,"((24, 12), 0.01)",6.55765656414794,True
+Padilla-Llano et al. (2014),4,Swift+MLP,Swift,"((24, 12), 0.1)",6.6405320233763625,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",9.085483389267592,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",9.86669449989254,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",9.186206022254165,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",9.302883935832192,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",8.64543540856806,True
+Padilla-Llano et al. (2014),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",9.344140237664753,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",9.944270491352931,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",9.418597441534898,False
+Padilla-Llano et al. (2014),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",8.219725839573728,True
+Padilla-Llano et al. (2014),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",8.427797406725237,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby,HS-200,"(2, 3000)",57.047874455167694,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby,HS-200,"(1, 3000)",40.11633212242268,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby,HS-200,"(2, 500)",45.01677944860573,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby,HS-200,"(2, 200)",35.378907135219954,True
+Padilla-Llano et al. (2016),4,KRR,Last,"(0.005, 0.02)",6.089531502471628,False
+Padilla-Llano et al. (2016),4,KRR,Last,"(0.005, 0.2)",6.867057267587937,False
+Padilla-Llano et al. (2016),4,KRR,Last,"(0.015, 0.02)",5.4054808541405395,False
+Padilla-Llano et al. (2016),4,KRR,Last,"(0.015, 0.2)",6.062953021196694,False
+Padilla-Llano et al. (2016),4,KRR,Last,"(0.04, 0.02)",4.832187665068407,True
+Padilla-Llano et al. (2016),4,KRR,Last,"(0.04, 0.2)",5.281337176444541,False
+Padilla-Llano et al. (2016),4,MLP,Last,"((12,), 0.01)",4.881761547710267,False
+Padilla-Llano et al. (2016),4,MLP,Last,"((12,), 0.1)",4.889498979723107,False
+Padilla-Llano et al. (2016),4,MLP,Last,"((24, 12), 0.01)",4.205516563582396,False
+Padilla-Llano et al. (2016),4,MLP,Last,"((24, 12), 0.1)",4.199221059896347,True
+Padilla-Llano et al. (2016),4,Voce+KRR,Voce,"(0.005, 0.02)",5.709030282952456,False
+Padilla-Llano et al. (2016),4,Voce+KRR,Voce,"(0.005, 0.2)",6.93046477171966,False
+Padilla-Llano et al. (2016),4,Voce+KRR,Voce,"(0.015, 0.02)",5.453590845124716,False
+Padilla-Llano et al. (2016),4,Voce+KRR,Voce,"(0.015, 0.2)",6.2781150195479665,False
+Padilla-Llano et al. (2016),4,Voce+KRR,Voce,"(0.04, 0.02)",5.1097812607093545,True
+Padilla-Llano et al. (2016),4,Voce+KRR,Voce,"(0.04, 0.2)",6.1893203704268664,False
+Padilla-Llano et al. (2016),4,Voce+MLP,Voce,"((12,), 0.01)",6.038770414871914,False
+Padilla-Llano et al. (2016),4,Voce+MLP,Voce,"((12,), 0.1)",5.994473674260935,False
+Padilla-Llano et al. (2016),4,Voce+MLP,Voce,"((24, 12), 0.01)",5.369853763851967,True
+Padilla-Llano et al. (2016),4,Voce+MLP,Voce,"((24, 12), 0.1)",5.403548775661788,False
+Padilla-Llano et al. (2016),4,Swift+KRR,Swift,"(0.005, 0.02)",5.309812279204806,False
+Padilla-Llano et al. (2016),4,Swift+KRR,Swift,"(0.005, 0.2)",6.425987046704039,False
+Padilla-Llano et al. (2016),4,Swift+KRR,Swift,"(0.015, 0.02)",4.6706273840249715,False
+Padilla-Llano et al. (2016),4,Swift+KRR,Swift,"(0.015, 0.2)",5.295472532805554,False
+Padilla-Llano et al. (2016),4,Swift+KRR,Swift,"(0.04, 0.02)",4.188152455823427,True
+Padilla-Llano et al. (2016),4,Swift+KRR,Swift,"(0.04, 0.2)",5.071065379259701,False
+Padilla-Llano et al. (2016),4,Swift+MLP,Swift,"((12,), 0.01)",5.520560280595487,False
+Padilla-Llano et al. (2016),4,Swift+MLP,Swift,"((12,), 0.1)",5.440236232115726,False
+Padilla-Llano et al. (2016),4,Swift+MLP,Swift,"((24, 12), 0.01)",5.079562882902794,False
+Padilla-Llano et al. (2016),4,Swift+MLP,Swift,"((24, 12), 0.1)",5.0395725817817505,True
+Padilla-Llano et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",6.158503519711099,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",7.865206272961416,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",5.589224625901263,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",7.181652344186808,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",5.321243806245917,True
+Padilla-Llano et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",6.570907506657611,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",7.046324067291343,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",6.934709022807365,False
+Padilla-Llano et al. (2016),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",5.156382956775307,True
+Padilla-Llano et al. (2016),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",5.181991562209445,False
+Peterman and Schafer (2014),4,Hockett-Sherby,HS-200,"(2, 3000)",57.49282703467949,False
+Peterman and Schafer (2014),4,Hockett-Sherby,HS-200,"(1, 3000)",42.61138731623404,False
+Peterman and Schafer (2014),4,Hockett-Sherby,HS-200,"(2, 500)",47.55717756764053,False
+Peterman and Schafer (2014),4,Hockett-Sherby,HS-200,"(2, 200)",38.464829265629,True
+Peterman and Schafer (2014),4,KRR,Last,"(0.005, 0.02)",10.330316134324308,False
+Peterman and Schafer (2014),4,KRR,Last,"(0.005, 0.2)",8.709173138455462,False
+Peterman and Schafer (2014),4,KRR,Last,"(0.015, 0.02)",7.5037712136489105,False
+Peterman and Schafer (2014),4,KRR,Last,"(0.015, 0.2)",8.070174685716982,False
+Peterman and Schafer (2014),4,KRR,Last,"(0.04, 0.02)",6.824234595000548,True
+Peterman and Schafer (2014),4,KRR,Last,"(0.04, 0.2)",7.406123780046601,False
+Peterman and Schafer (2014),4,MLP,Last,"((12,), 0.01)",7.45539677971671,False
+Peterman and Schafer (2014),4,MLP,Last,"((12,), 0.1)",7.374661976789622,False
+Peterman and Schafer (2014),4,MLP,Last,"((24, 12), 0.01)",5.650261804838566,False
+Peterman and Schafer (2014),4,MLP,Last,"((24, 12), 0.1)",5.581731340858476,True
+Peterman and Schafer (2014),4,Voce+KRR,Voce,"(0.005, 0.02)",7.426364197593295,True
+Peterman and Schafer (2014),4,Voce+KRR,Voce,"(0.005, 0.2)",10.96222510216038,False
+Peterman and Schafer (2014),4,Voce+KRR,Voce,"(0.015, 0.02)",8.648869755373147,False
+Peterman and Schafer (2014),4,Voce+KRR,Voce,"(0.015, 0.2)",8.92519150896267,False
+Peterman and Schafer (2014),4,Voce+KRR,Voce,"(0.04, 0.02)",8.056699270172052,False
+Peterman and Schafer (2014),4,Voce+KRR,Voce,"(0.04, 0.2)",8.436963247767501,False
+Peterman and Schafer (2014),4,Voce+MLP,Voce,"((12,), 0.01)",9.890220977351323,False
+Peterman and Schafer (2014),4,Voce+MLP,Voce,"((12,), 0.1)",9.652470750369623,False
+Peterman and Schafer (2014),4,Voce+MLP,Voce,"((24, 12), 0.01)",8.957264728923258,False
+Peterman and Schafer (2014),4,Voce+MLP,Voce,"((24, 12), 0.1)",8.699469361433627,True
+Peterman and Schafer (2014),4,Swift+KRR,Swift,"(0.005, 0.02)",8.566352985565855,False
+Peterman and Schafer (2014),4,Swift+KRR,Swift,"(0.005, 0.2)",8.556959824921835,False
+Peterman and Schafer (2014),4,Swift+KRR,Swift,"(0.015, 0.02)",6.426198195934928,False
+Peterman and Schafer (2014),4,Swift+KRR,Swift,"(0.015, 0.2)",6.923053192885661,False
+Peterman and Schafer (2014),4,Swift+KRR,Swift,"(0.04, 0.02)",6.156988050187811,True
+Peterman and Schafer (2014),4,Swift+KRR,Swift,"(0.04, 0.2)",6.3083193225126655,False
+Peterman and Schafer (2014),4,Swift+MLP,Swift,"((12,), 0.01)",6.310616582802413,False
+Peterman and Schafer (2014),4,Swift+MLP,Swift,"((12,), 0.1)",6.585538760015653,False
+Peterman and Schafer (2014),4,Swift+MLP,Swift,"((24, 12), 0.01)",6.223443229198666,True
+Peterman and Schafer (2014),4,Swift+MLP,Swift,"((24, 12), 0.1)",6.601972049313769,False
+Peterman and Schafer (2014),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",8.863273772944947,False
+Peterman and Schafer (2014),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",9.401013832572675,False
+Peterman and Schafer (2014),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",8.11295956272915,False
+Peterman and Schafer (2014),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",8.397715562658227,False
+Peterman and Schafer (2014),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",6.749141070883888,True
+Peterman and Schafer (2014),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",7.887006501526337,False
+Peterman and Schafer (2014),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",7.906947625485804,False
+Peterman and Schafer (2014),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",7.730467956470741,False
+Peterman and Schafer (2014),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",6.767282979048539,True
+Peterman and Schafer (2014),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",6.767396483897453,False
+Tao et al. (2017),4,Hockett-Sherby,HS-200,"(2, 3000)",55.41893407202945,False
+Tao et al. (2017),4,Hockett-Sherby,HS-200,"(1, 3000)",43.09739497558762,False
+Tao et al. (2017),4,Hockett-Sherby,HS-200,"(2, 500)",46.55192682268182,False
+Tao et al. (2017),4,Hockett-Sherby,HS-200,"(2, 200)",38.71849164535482,True
+Tao et al. (2017),4,KRR,Last,"(0.005, 0.02)",8.274721419163345,False
+Tao et al. (2017),4,KRR,Last,"(0.005, 0.2)",8.584288927019282,False
+Tao et al. (2017),4,KRR,Last,"(0.015, 0.02)",7.880162359640147,False
+Tao et al. (2017),4,KRR,Last,"(0.015, 0.2)",8.134027785598441,False
+Tao et al. (2017),4,KRR,Last,"(0.04, 0.02)",6.873367502872324,True
+Tao et al. (2017),4,KRR,Last,"(0.04, 0.2)",7.424838007152884,False
+Tao et al. (2017),4,MLP,Last,"((12,), 0.01)",6.76945788522572,False
+Tao et al. (2017),4,MLP,Last,"((12,), 0.1)",6.764791907677365,False
+Tao et al. (2017),4,MLP,Last,"((24, 12), 0.01)",6.1537113096637635,True
+Tao et al. (2017),4,MLP,Last,"((24, 12), 0.1)",6.182199960810831,False
+Tao et al. (2017),4,Voce+KRR,Voce,"(0.005, 0.02)",9.047403209054007,True
+Tao et al. (2017),4,Voce+KRR,Voce,"(0.005, 0.2)",11.840025197229739,False
+Tao et al. (2017),4,Voce+KRR,Voce,"(0.015, 0.02)",9.373905114837997,False
+Tao et al. (2017),4,Voce+KRR,Voce,"(0.015, 0.2)",9.898275114612678,False
+Tao et al. (2017),4,Voce+KRR,Voce,"(0.04, 0.02)",9.17250898241521,False
+Tao et al. (2017),4,Voce+KRR,Voce,"(0.04, 0.2)",9.529440677312671,False
+Tao et al. (2017),4,Voce+MLP,Voce,"((12,), 0.01)",8.61116328898216,True
+Tao et al. (2017),4,Voce+MLP,Voce,"((12,), 0.1)",8.989061179600927,False
+Tao et al. (2017),4,Voce+MLP,Voce,"((24, 12), 0.01)",9.294558685828646,False
+Tao et al. (2017),4,Voce+MLP,Voce,"((24, 12), 0.1)",9.386418902287,False
+Tao et al. (2017),4,Swift+KRR,Swift,"(0.005, 0.02)",6.729163688138689,False
+Tao et al. (2017),4,Swift+KRR,Swift,"(0.005, 0.2)",8.608451099350258,False
+Tao et al. (2017),4,Swift+KRR,Swift,"(0.015, 0.02)",6.200263010501241,False
+Tao et al. (2017),4,Swift+KRR,Swift,"(0.015, 0.2)",6.581220333761656,False
+Tao et al. (2017),4,Swift+KRR,Swift,"(0.04, 0.02)",6.326738718812278,False
+Tao et al. (2017),4,Swift+KRR,Swift,"(0.04, 0.2)",6.131607661094116,True
+Tao et al. (2017),4,Swift+MLP,Swift,"((12,), 0.01)",7.159328716658399,False
+Tao et al. (2017),4,Swift+MLP,Swift,"((12,), 0.1)",6.970178122476169,True
+Tao et al. (2017),4,Swift+MLP,Swift,"((24, 12), 0.01)",6.994959421085367,False
+Tao et al. (2017),4,Swift+MLP,Swift,"((24, 12), 0.1)",7.203331289770586,False
+Tao et al. (2017),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",7.312734983456002,False
+Tao et al. (2017),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",10.078439971764475,False
+Tao et al. (2017),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",7.9251832494588355,False
+Tao et al. (2017),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",8.533333568726388,False
+Tao et al. (2017),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",7.139950243348305,True
+Tao et al. (2017),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",8.15683121668665,False
+Tao et al. (2017),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",8.936336874835478,False
+Tao et al. (2017),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",8.927986872746226,False
+Tao et al. (2017),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",6.62423724210379,True
+Tao et al. (2017),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",6.730231129508407,False
+Torabian et al. (2016),4,Hockett-Sherby,HS-200,"(2, 3000)",56.681733889208274,False
+Torabian et al. (2016),4,Hockett-Sherby,HS-200,"(1, 3000)",43.8733175527248,False
+Torabian et al. (2016),4,Hockett-Sherby,HS-200,"(2, 500)",47.1390633156564,False
+Torabian et al. (2016),4,Hockett-Sherby,HS-200,"(2, 200)",38.73315049777219,True
+Torabian et al. (2016),4,KRR,Last,"(0.005, 0.02)",9.048854527172399,False
+Torabian et al. (2016),4,KRR,Last,"(0.005, 0.2)",8.385573606288322,False
+Torabian et al. (2016),4,KRR,Last,"(0.015, 0.02)",7.630650028358152,False
+Torabian et al. (2016),4,KRR,Last,"(0.015, 0.2)",7.977990443436763,False
+Torabian et al. (2016),4,KRR,Last,"(0.04, 0.02)",6.977053644800243,True
+Torabian et al. (2016),4,KRR,Last,"(0.04, 0.2)",7.55455558063104,False
+Torabian et al. (2016),4,MLP,Last,"((12,), 0.01)",6.5540134229918126,False
+Torabian et al. (2016),4,MLP,Last,"((12,), 0.1)",6.564471875030554,False
+Torabian et al. (2016),4,MLP,Last,"((24, 12), 0.01)",5.4770711034801165,False
+Torabian et al. (2016),4,MLP,Last,"((24, 12), 0.1)",5.3173927944681365,True
+Torabian et al. (2016),4,Voce+KRR,Voce,"(0.005, 0.02)",7.130634173127641,True
+Torabian et al. (2016),4,Voce+KRR,Voce,"(0.005, 0.2)",10.709265420149313,False
+Torabian et al. (2016),4,Voce+KRR,Voce,"(0.015, 0.02)",8.558452838478598,False
+Torabian et al. (2016),4,Voce+KRR,Voce,"(0.015, 0.2)",8.867458159301256,False
+Torabian et al. (2016),4,Voce+KRR,Voce,"(0.04, 0.02)",8.336114544434286,False
+Torabian et al. (2016),4,Voce+KRR,Voce,"(0.04, 0.2)",8.715551999504733,False
+Torabian et al. (2016),4,Voce+MLP,Voce,"((12,), 0.01)",10.291855317163265,False
+Torabian et al. (2016),4,Voce+MLP,Voce,"((12,), 0.1)",10.211637519725052,False
+Torabian et al. (2016),4,Voce+MLP,Voce,"((24, 12), 0.01)",8.63896370706819,True
+Torabian et al. (2016),4,Voce+MLP,Voce,"((24, 12), 0.1)",8.878173302969634,False
+Torabian et al. (2016),4,Swift+KRR,Swift,"(0.005, 0.02)",8.092927945328743,False
+Torabian et al. (2016),4,Swift+KRR,Swift,"(0.005, 0.2)",8.400013610917181,False
+Torabian et al. (2016),4,Swift+KRR,Swift,"(0.015, 0.02)",6.425393326440139,False
+Torabian et al. (2016),4,Swift+KRR,Swift,"(0.015, 0.2)",6.89464897705294,False
+Torabian et al. (2016),4,Swift+KRR,Swift,"(0.04, 0.02)",6.270302223502906,True
+Torabian et al. (2016),4,Swift+KRR,Swift,"(0.04, 0.2)",6.429591226822967,False
+Torabian et al. (2016),4,Swift+MLP,Swift,"((12,), 0.01)",7.480848840452295,False
+Torabian et al. (2016),4,Swift+MLP,Swift,"((12,), 0.1)",7.439379782590651,False
+Torabian et al. (2016),4,Swift+MLP,Swift,"((24, 12), 0.01)",7.070066171527852,False
+Torabian et al. (2016),4,Swift+MLP,Swift,"((24, 12), 0.1)",6.8066386888492785,True
+Torabian et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",8.139185480427495,False
+Torabian et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",9.262173196889337,False
+Torabian et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",7.86874909655124,False
+Torabian et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",8.173419540942215,False
+Torabian et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",6.749112536044732,True
+Torabian et al. (2016),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",7.548886647904966,False
+Torabian et al. (2016),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",7.921243313771418,False
+Torabian et al. (2016),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",7.909311369174601,False
+Torabian et al. (2016),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",6.0231599014331065,False
+Torabian et al. (2016),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",5.981296185179562,True
+Xia et al. (2021),4,Hockett-Sherby,HS-200,"(2, 3000)",59.62696867406542,False
+Xia et al. (2021),4,Hockett-Sherby,HS-200,"(1, 3000)",44.455666248689106,False
+Xia et al. (2021),4,Hockett-Sherby,HS-200,"(2, 500)",48.87524538925359,False
+Xia et al. (2021),4,Hockett-Sherby,HS-200,"(2, 200)",37.30812486690765,True
+Xia et al. (2021),4,KRR,Last,"(0.005, 0.02)",7.611824538864432,False
+Xia et al. (2021),4,KRR,Last,"(0.005, 0.2)",8.613742318396195,False
+Xia et al. (2021),4,KRR,Last,"(0.015, 0.02)",6.153115175125157,False
+Xia et al. (2021),4,KRR,Last,"(0.015, 0.2)",7.080495793739975,False
+Xia et al. (2021),4,KRR,Last,"(0.04, 0.02)",5.926177506523881,True
+Xia et al. (2021),4,KRR,Last,"(0.04, 0.2)",6.329643553691845,False
+Xia et al. (2021),4,MLP,Last,"((12,), 0.01)",6.100221827684428,False
+Xia et al. (2021),4,MLP,Last,"((12,), 0.1)",6.093907145310116,False
+Xia et al. (2021),4,MLP,Last,"((24, 12), 0.01)",5.449613264895082,False
+Xia et al. (2021),4,MLP,Last,"((24, 12), 0.1)",5.348139286187188,True
+Xia et al. (2021),4,Voce+KRR,Voce,"(0.005, 0.02)",6.526959045175464,False
+Xia et al. (2021),4,Voce+KRR,Voce,"(0.005, 0.2)",8.33635456697325,False
+Xia et al. (2021),4,Voce+KRR,Voce,"(0.015, 0.02)",5.725003884547789,True
+Xia et al. (2021),4,Voce+KRR,Voce,"(0.015, 0.2)",6.516314280912693,False
+Xia et al. (2021),4,Voce+KRR,Voce,"(0.04, 0.02)",6.191602899053233,False
+Xia et al. (2021),4,Voce+KRR,Voce,"(0.04, 0.2)",6.0845788023883065,False
+Xia et al. (2021),4,Voce+MLP,Voce,"((12,), 0.01)",6.422395207230229,False
+Xia et al. (2021),4,Voce+MLP,Voce,"((12,), 0.1)",6.5319165925749525,False
+Xia et al. (2021),4,Voce+MLP,Voce,"((24, 12), 0.01)",6.18440745247362,False
+Xia et al. (2021),4,Voce+MLP,Voce,"((24, 12), 0.1)",5.939299118166715,True
+Xia et al. (2021),4,Swift+KRR,Swift,"(0.005, 0.02)",6.412284297664657,False
+Xia et al. (2021),4,Swift+KRR,Swift,"(0.005, 0.2)",7.96815540109633,False
+Xia et al. (2021),4,Swift+KRR,Swift,"(0.015, 0.02)",5.603174975441455,True
+Xia et al. (2021),4,Swift+KRR,Swift,"(0.015, 0.2)",5.969889282630697,False
+Xia et al. (2021),4,Swift+KRR,Swift,"(0.04, 0.02)",6.0355828198098225,False
+Xia et al. (2021),4,Swift+KRR,Swift,"(0.04, 0.2)",5.841356858202786,False
+Xia et al. (2021),4,Swift+MLP,Swift,"((12,), 0.01)",5.745676384314135,False
+Xia et al. (2021),4,Swift+MLP,Swift,"((12,), 0.1)",5.7434929794052145,False
+Xia et al. (2021),4,Swift+MLP,Swift,"((24, 12), 0.01)",5.442332176503332,False
+Xia et al. (2021),4,Swift+MLP,Swift,"((24, 12), 0.1)",5.240243686351419,True
+Xia et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",7.307450275720549,False
+Xia et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",8.696192828681134,False
+Xia et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",5.923781347975335,False
+Xia et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",7.003912262973111,False
+Xia et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",5.375144444718533,True
+Xia et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",6.173439731091686,False
+Xia et al. (2021),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",6.516213082731093,False
+Xia et al. (2021),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",6.3677858581482,False
+Xia et al. (2021),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",5.482661575686141,True
+Xia et al. (2021),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",5.618785844728084,False
+Yu and Schafer (2003),4,Hockett-Sherby,HS-200,"(2, 3000)",62.67084869685538,False
+Yu and Schafer (2003),4,Hockett-Sherby,HS-200,"(1, 3000)",42.419688418814594,False
+Yu and Schafer (2003),4,Hockett-Sherby,HS-200,"(2, 500)",51.19717299849115,False
+Yu and Schafer (2003),4,Hockett-Sherby,HS-200,"(2, 200)",41.05862692577539,True
+Yu and Schafer (2003),4,KRR,Last,"(0.005, 0.02)",7.395100693347967,False
+Yu and Schafer (2003),4,KRR,Last,"(0.005, 0.2)",8.596947955152515,False
+Yu and Schafer (2003),4,KRR,Last,"(0.015, 0.02)",7.223776389850191,False
+Yu and Schafer (2003),4,KRR,Last,"(0.015, 0.2)",7.552012740628497,False
+Yu and Schafer (2003),4,KRR,Last,"(0.04, 0.02)",6.872743621168315,True
+Yu and Schafer (2003),4,KRR,Last,"(0.04, 0.2)",7.08151190960608,False
+Yu and Schafer (2003),4,MLP,Last,"((12,), 0.01)",6.712326701640492,False
+Yu and Schafer (2003),4,MLP,Last,"((12,), 0.1)",6.749808871842003,False
+Yu and Schafer (2003),4,MLP,Last,"((24, 12), 0.01)",6.1437095901096965,True
+Yu and Schafer (2003),4,MLP,Last,"((24, 12), 0.1)",6.147699896505773,False
+Yu and Schafer (2003),4,Voce+KRR,Voce,"(0.005, 0.02)",7.325602576227907,False
+Yu and Schafer (2003),4,Voce+KRR,Voce,"(0.005, 0.2)",8.956505853520868,False
+Yu and Schafer (2003),4,Voce+KRR,Voce,"(0.015, 0.02)",7.117571354583121,False
+Yu and Schafer (2003),4,Voce+KRR,Voce,"(0.015, 0.2)",7.768574927018347,False
+Yu and Schafer (2003),4,Voce+KRR,Voce,"(0.04, 0.02)",6.7753163763679325,True
+Yu and Schafer (2003),4,Voce+KRR,Voce,"(0.04, 0.2)",7.196293457942138,False
+Yu and Schafer (2003),4,Voce+MLP,Voce,"((12,), 0.01)",7.1499704629818,False
+Yu and Schafer (2003),4,Voce+MLP,Voce,"((12,), 0.1)",7.038244865844471,False
+Yu and Schafer (2003),4,Voce+MLP,Voce,"((24, 12), 0.01)",6.927419140228175,True
+Yu and Schafer (2003),4,Voce+MLP,Voce,"((24, 12), 0.1)",7.152952488995996,False
+Yu and Schafer (2003),4,Swift+KRR,Swift,"(0.005, 0.02)",6.88758946403544,False
+Yu and Schafer (2003),4,Swift+KRR,Swift,"(0.005, 0.2)",8.597585494612579,False
+Yu and Schafer (2003),4,Swift+KRR,Swift,"(0.015, 0.02)",6.5284213873594865,False
+Yu and Schafer (2003),4,Swift+KRR,Swift,"(0.015, 0.2)",6.981056277836105,False
+Yu and Schafer (2003),4,Swift+KRR,Swift,"(0.04, 0.02)",6.171289371952241,True
+Yu and Schafer (2003),4,Swift+KRR,Swift,"(0.04, 0.2)",6.359393550888038,False
+Yu and Schafer (2003),4,Swift+MLP,Swift,"((12,), 0.01)",6.449650007133456,False
+Yu and Schafer (2003),4,Swift+MLP,Swift,"((12,), 0.1)",6.676812963707508,False
+Yu and Schafer (2003),4,Swift+MLP,Swift,"((24, 12), 0.01)",6.365143352099241,False
+Yu and Schafer (2003),4,Swift+MLP,Swift,"((24, 12), 0.1)",6.298464579557187,True
+Yu and Schafer (2003),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",7.39678620707909,False
+Yu and Schafer (2003),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",8.903053034865355,False
+Yu and Schafer (2003),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",7.442738615628711,False
+Yu and Schafer (2003),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",8.207835761026256,False
+Yu and Schafer (2003),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",6.993160071484627,True
+Yu and Schafer (2003),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",8.033172072575413,False
+Yu and Schafer (2003),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",7.612167429714983,False
+Yu and Schafer (2003),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",7.691995997522734,False
+Yu and Schafer (2003),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",6.740727851049753,True
+Yu and Schafer (2003),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",6.810605772166602,False
+Zhang et al. (2021),4,Hockett-Sherby,HS-200,"(2, 3000)",52.96548310253243,False
+Zhang et al. (2021),4,Hockett-Sherby,HS-200,"(1, 3000)",43.35360795213686,False
+Zhang et al. (2021),4,Hockett-Sherby,HS-200,"(2, 500)",46.096994435427575,False
+Zhang et al. (2021),4,Hockett-Sherby,HS-200,"(2, 200)",39.357986875664494,True
+Zhang et al. (2021),4,KRR,Last,"(0.005, 0.02)",6.767611386699309,False
+Zhang et al. (2021),4,KRR,Last,"(0.005, 0.2)",8.168346783669772,False
+Zhang et al. (2021),4,KRR,Last,"(0.015, 0.02)",6.200093865206993,False
+Zhang et al. (2021),4,KRR,Last,"(0.015, 0.2)",6.829279274024706,False
+Zhang et al. (2021),4,KRR,Last,"(0.04, 0.02)",5.665492016871387,True
+Zhang et al. (2021),4,KRR,Last,"(0.04, 0.2)",6.132523016072531,False
+Zhang et al. (2021),4,MLP,Last,"((12,), 0.01)",6.050075800211796,False
+Zhang et al. (2021),4,MLP,Last,"((12,), 0.1)",6.045358338277966,False
+Zhang et al. (2021),4,MLP,Last,"((24, 12), 0.01)",5.417484059874812,False
+Zhang et al. (2021),4,MLP,Last,"((24, 12), 0.1)",5.352881669190225,True
+Zhang et al. (2021),4,Voce+KRR,Voce,"(0.005, 0.02)",6.549910944945877,False
+Zhang et al. (2021),4,Voce+KRR,Voce,"(0.005, 0.2)",8.510599717763933,False
+Zhang et al. (2021),4,Voce+KRR,Voce,"(0.015, 0.02)",5.9879866602933856,False
+Zhang et al. (2021),4,Voce+KRR,Voce,"(0.015, 0.2)",6.923546719557407,False
+Zhang et al. (2021),4,Voce+KRR,Voce,"(0.04, 0.02)",5.7984795796315565,True
+Zhang et al. (2021),4,Voce+KRR,Voce,"(0.04, 0.2)",6.304338074628747,False
+Zhang et al. (2021),4,Voce+MLP,Voce,"((12,), 0.01)",6.445506287604645,False
+Zhang et al. (2021),4,Voce+MLP,Voce,"((12,), 0.1)",6.600748804605379,False
+Zhang et al. (2021),4,Voce+MLP,Voce,"((24, 12), 0.01)",5.692488337708541,True
+Zhang et al. (2021),4,Voce+MLP,Voce,"((24, 12), 0.1)",5.723637113920257,False
+Zhang et al. (2021),4,Swift+KRR,Swift,"(0.005, 0.02)",6.16000302672121,False
+Zhang et al. (2021),4,Swift+KRR,Swift,"(0.005, 0.2)",8.224109872658344,False
+Zhang et al. (2021),4,Swift+KRR,Swift,"(0.015, 0.02)",5.510867510302372,False
+Zhang et al. (2021),4,Swift+KRR,Swift,"(0.015, 0.2)",6.329044628043679,False
+Zhang et al. (2021),4,Swift+KRR,Swift,"(0.04, 0.02)",5.418882087974007,True
+Zhang et al. (2021),4,Swift+KRR,Swift,"(0.04, 0.2)",5.724155224497357,False
+Zhang et al. (2021),4,Swift+MLP,Swift,"((12,), 0.01)",6.10440662619861,False
+Zhang et al. (2021),4,Swift+MLP,Swift,"((12,), 0.1)",6.1828572822425665,False
+Zhang et al. (2021),4,Swift+MLP,Swift,"((24, 12), 0.01)",5.582180964737666,False
+Zhang et al. (2021),4,Swift+MLP,Swift,"((24, 12), 0.1)",5.4224302080826785,True
+Zhang et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.02)",7.040341864700094,False
+Zhang et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.005, 0.2)",8.79142289767895,False
+Zhang et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.02)",6.434064215523707,False
+Zhang et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.015, 0.2)",7.810964438835514,False
+Zhang et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.02)",5.59527046302338,True
+Zhang et al. (2021),4,Hockett-Sherby+KRR,HS-200,"(0.04, 0.2)",7.1156782808413395,False
+Zhang et al. (2021),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.01)",7.038323770494135,False
+Zhang et al. (2021),4,Hockett-Sherby+MLP,HS-200,"((12,), 0.1)",6.991036196322263,False
+Zhang et al. (2021),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.01)",6.136892010242051,False
+Zhang et al. (2021),4,Hockett-Sherby+MLP,HS-200,"((24, 12), 0.1)",5.943529523746784,True
+Ayhan & Schafer (2015),5,Hockett-Sherby,HS-n1,"(2, 3000)",46.376711650400495,False
+Ayhan & Schafer (2015),5,Hockett-Sherby,HS-n1,"(1, 3000)",29.41943105700706,True
+Ayhan & Schafer (2015),5,Hockett-Sherby,HS-n1,"(2, 500)",38.73464285233735,False
+Ayhan & Schafer (2015),5,Hockett-Sherby,HS-n1,"(2, 200)",30.94375749677435,False
+Ayhan & Schafer (2015),5,KRR,Last,"(0.005, 0.02)",5.212796188625814,False
+Ayhan & Schafer (2015),5,KRR,Last,"(0.005, 0.2)",5.465041857559949,False
+Ayhan & Schafer (2015),5,KRR,Last,"(0.015, 0.02)",4.405941207705218,False
+Ayhan & Schafer (2015),5,KRR,Last,"(0.015, 0.2)",4.942472494889768,False
+Ayhan & Schafer (2015),5,KRR,Last,"(0.04, 0.02)",3.911511687926205,True
+Ayhan & Schafer (2015),5,KRR,Last,"(0.04, 0.2)",4.218392552651415,False
+Ayhan & Schafer (2015),5,MLP,Last,"((12,), 0.01)",4.3390396696262945,False
+Ayhan & Schafer (2015),5,MLP,Last,"((12,), 0.1)",4.352303116562137,False
+Ayhan & Schafer (2015),5,MLP,Last,"((24, 12), 0.01)",3.8492273270603725,False
+Ayhan & Schafer (2015),5,MLP,Last,"((24, 12), 0.1)",3.692885304693755,True
+Ayhan & Schafer (2015),5,Voce+KRR,Voce,"(0.005, 0.02)",4.683300379857318,False
+Ayhan & Schafer (2015),5,Voce+KRR,Voce,"(0.005, 0.2)",5.763988354826548,False
+Ayhan & Schafer (2015),5,Voce+KRR,Voce,"(0.015, 0.02)",4.607118437664767,False
+Ayhan & Schafer (2015),5,Voce+KRR,Voce,"(0.015, 0.2)",5.202966521081173,False
+Ayhan & Schafer (2015),5,Voce+KRR,Voce,"(0.04, 0.02)",4.403289085870899,True
+Ayhan & Schafer (2015),5,Voce+KRR,Voce,"(0.04, 0.2)",4.914232713057459,False
+Ayhan & Schafer (2015),5,Voce+MLP,Voce,"((12,), 0.01)",4.786955625526732,False
+Ayhan & Schafer (2015),5,Voce+MLP,Voce,"((12,), 0.1)",4.6784443859725435,False
+Ayhan & Schafer (2015),5,Voce+MLP,Voce,"((24, 12), 0.01)",4.529123188496507,False
+Ayhan & Schafer (2015),5,Voce+MLP,Voce,"((24, 12), 0.1)",4.424048217107735,True
+Ayhan & Schafer (2015),5,Swift+KRR,Swift,"(0.005, 0.02)",4.97327741534657,False
+Ayhan & Schafer (2015),5,Swift+KRR,Swift,"(0.005, 0.2)",5.637746266865869,False
+Ayhan & Schafer (2015),5,Swift+KRR,Swift,"(0.015, 0.02)",4.097656537775595,False
+Ayhan & Schafer (2015),5,Swift+KRR,Swift,"(0.015, 0.2)",4.645477560874044,False
+Ayhan & Schafer (2015),5,Swift+KRR,Swift,"(0.04, 0.02)",3.693999692346307,True
+Ayhan & Schafer (2015),5,Swift+KRR,Swift,"(0.04, 0.2)",4.126617185439188,False
+Ayhan & Schafer (2015),5,Swift+MLP,Swift,"((12,), 0.01)",4.4388847750866605,False
+Ayhan & Schafer (2015),5,Swift+MLP,Swift,"((12,), 0.1)",4.343717084854699,False
+Ayhan & Schafer (2015),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.748944877509926,True
+Ayhan & Schafer (2015),5,Swift+MLP,Swift,"((24, 12), 0.1)",3.821910797440143,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",4.79782500953343,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",5.601002550608793,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",4.331686836323036,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",4.936835104573829,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",4.05149852455213,True
+Ayhan & Schafer (2015),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",4.579477761344282,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",4.760705870465123,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",4.658051931896006,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",4.090421518111583,False
+Ayhan & Schafer (2015),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",4.076390291841112,True
+Ding (2022),5,Hockett-Sherby,HS-n1,"(2, 3000)",47.210954192676994,False
+Ding (2022),5,Hockett-Sherby,HS-n1,"(1, 3000)",28.66894085757669,True
+Ding (2022),5,Hockett-Sherby,HS-n1,"(2, 500)",39.62461935514489,False
+Ding (2022),5,Hockett-Sherby,HS-n1,"(2, 200)",30.809010208924704,False
+Ding (2022),5,KRR,Last,"(0.005, 0.02)",5.965864100753156,False
+Ding (2022),5,KRR,Last,"(0.005, 0.2)",5.735552574411153,False
+Ding (2022),5,KRR,Last,"(0.015, 0.02)",4.992969308610133,False
+Ding (2022),5,KRR,Last,"(0.015, 0.2)",5.415789529457532,False
+Ding (2022),5,KRR,Last,"(0.04, 0.02)",4.677810627260774,True
+Ding (2022),5,KRR,Last,"(0.04, 0.2)",4.717644469611332,False
+Ding (2022),5,MLP,Last,"((12,), 0.01)",4.648752491384872,False
+Ding (2022),5,MLP,Last,"((12,), 0.1)",4.642479981744383,False
+Ding (2022),5,MLP,Last,"((24, 12), 0.01)",3.933166903983711,True
+Ding (2022),5,MLP,Last,"((24, 12), 0.1)",4.013705363347138,False
+Ding (2022),5,Voce+KRR,Voce,"(0.005, 0.02)",4.835618602193043,True
+Ding (2022),5,Voce+KRR,Voce,"(0.005, 0.2)",7.735032517471375,False
+Ding (2022),5,Voce+KRR,Voce,"(0.015, 0.02)",5.083662767300553,False
+Ding (2022),5,Voce+KRR,Voce,"(0.015, 0.2)",6.035631327177369,False
+Ding (2022),5,Voce+KRR,Voce,"(0.04, 0.02)",5.390072099299651,False
+Ding (2022),5,Voce+KRR,Voce,"(0.04, 0.2)",5.553443091318898,False
+Ding (2022),5,Voce+MLP,Voce,"((12,), 0.01)",6.364771708694051,False
+Ding (2022),5,Voce+MLP,Voce,"((12,), 0.1)",6.248367784436714,False
+Ding (2022),5,Voce+MLP,Voce,"((24, 12), 0.01)",5.023497048398644,True
+Ding (2022),5,Voce+MLP,Voce,"((24, 12), 0.1)",5.106767883826938,False
+Ding (2022),5,Swift+KRR,Swift,"(0.005, 0.02)",5.216221072841406,False
+Ding (2022),5,Swift+KRR,Swift,"(0.005, 0.2)",5.845128700344454,False
+Ding (2022),5,Swift+KRR,Swift,"(0.015, 0.02)",4.315682985764021,False
+Ding (2022),5,Swift+KRR,Swift,"(0.015, 0.2)",4.756841070783157,False
+Ding (2022),5,Swift+KRR,Swift,"(0.04, 0.02)",4.0269508511706835,True
+Ding (2022),5,Swift+KRR,Swift,"(0.04, 0.2)",4.160681803729139,False
+Ding (2022),5,Swift+MLP,Swift,"((12,), 0.01)",4.315995336500767,False
+Ding (2022),5,Swift+MLP,Swift,"((12,), 0.1)",4.4627784121137655,False
+Ding (2022),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.7700964442381686,False
+Ding (2022),5,Swift+MLP,Swift,"((24, 12), 0.1)",3.7451199719811323,True
+Ding (2022),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",4.683808039777193,False
+Ding (2022),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",6.865131771139409,False
+Ding (2022),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",4.077444591180194,True
+Ding (2022),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",5.049166969159533,False
+Ding (2022),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",4.35957816291223,False
+Ding (2022),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",4.505805250181826,False
+Ding (2022),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",5.643332751553939,False
+Ding (2022),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",5.646014091667514,False
+Ding (2022),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",4.371168441349532,True
+Ding (2022),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",4.478763500491953,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby,HS-n1,"(2, 3000)",43.74439308843602,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby,HS-n1,"(1, 3000)",28.56379327249674,True
+Fratamico et al. (2018a; b),5,Hockett-Sherby,HS-n1,"(2, 500)",37.58189327015253,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby,HS-n1,"(2, 200)",31.037176037863436,False
+Fratamico et al. (2018a; b),5,KRR,Last,"(0.005, 0.02)",6.02520260285664,False
+Fratamico et al. (2018a; b),5,KRR,Last,"(0.005, 0.2)",6.364501685833192,False
+Fratamico et al. (2018a; b),5,KRR,Last,"(0.015, 0.02)",5.260223129210227,False
+Fratamico et al. (2018a; b),5,KRR,Last,"(0.015, 0.2)",5.669661995870717,False
+Fratamico et al. (2018a; b),5,KRR,Last,"(0.04, 0.02)",4.760603089102996,True
+Fratamico et al. (2018a; b),5,KRR,Last,"(0.04, 0.2)",5.041419540102973,False
+Fratamico et al. (2018a; b),5,MLP,Last,"((12,), 0.01)",4.883779153643426,False
+Fratamico et al. (2018a; b),5,MLP,Last,"((12,), 0.1)",4.89611458298826,False
+Fratamico et al. (2018a; b),5,MLP,Last,"((24, 12), 0.01)",4.04284537413021,False
+Fratamico et al. (2018a; b),5,MLP,Last,"((24, 12), 0.1)",4.040679628955599,True
+Fratamico et al. (2018a; b),5,Voce+KRR,Voce,"(0.005, 0.02)",7.7317331668260705,False
+Fratamico et al. (2018a; b),5,Voce+KRR,Voce,"(0.005, 0.2)",9.418711482974297,False
+Fratamico et al. (2018a; b),5,Voce+KRR,Voce,"(0.015, 0.02)",6.193947375698886,False
+Fratamico et al. (2018a; b),5,Voce+KRR,Voce,"(0.015, 0.2)",6.772879441377841,False
+Fratamico et al. (2018a; b),5,Voce+KRR,Voce,"(0.04, 0.02)",5.878302702236265,True
+Fratamico et al. (2018a; b),5,Voce+KRR,Voce,"(0.04, 0.2)",6.333023119854304,False
+Fratamico et al. (2018a; b),5,Voce+MLP,Voce,"((12,), 0.01)",8.115793220626585,False
+Fratamico et al. (2018a; b),5,Voce+MLP,Voce,"((12,), 0.1)",8.179369209720335,False
+Fratamico et al. (2018a; b),5,Voce+MLP,Voce,"((24, 12), 0.01)",5.694730513380217,True
+Fratamico et al. (2018a; b),5,Voce+MLP,Voce,"((24, 12), 0.1)",5.861780136664504,False
+Fratamico et al. (2018a; b),5,Swift+KRR,Swift,"(0.005, 0.02)",5.570081093569823,False
+Fratamico et al. (2018a; b),5,Swift+KRR,Swift,"(0.005, 0.2)",6.812024764547126,False
+Fratamico et al. (2018a; b),5,Swift+KRR,Swift,"(0.015, 0.02)",4.300354078250986,False
+Fratamico et al. (2018a; b),5,Swift+KRR,Swift,"(0.015, 0.2)",4.829362420655171,False
+Fratamico et al. (2018a; b),5,Swift+KRR,Swift,"(0.04, 0.02)",3.74116006195989,True
+Fratamico et al. (2018a; b),5,Swift+KRR,Swift,"(0.04, 0.2)",4.265521285164645,False
+Fratamico et al. (2018a; b),5,Swift+MLP,Swift,"((12,), 0.01)",4.647793797393671,False
+Fratamico et al. (2018a; b),5,Swift+MLP,Swift,"((12,), 0.1)",4.75616045910619,False
+Fratamico et al. (2018a; b),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.648154411919122,True
+Fratamico et al. (2018a; b),5,Swift+MLP,Swift,"((24, 12), 0.1)",4.189559693482223,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",6.889306426226786,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",8.460803767230512,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",5.193466547834602,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",5.891676341969473,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",4.685366537083266,True
+Fratamico et al. (2018a; b),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",5.468419575858873,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",8.010188354062517,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",7.933191911409064,False
+Fratamico et al. (2018a; b),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",4.680238297425111,True
+Fratamico et al. (2018a; b),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",4.981242520110183,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby,HS-n1,"(2, 3000)",47.85270482276536,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby,HS-n1,"(1, 3000)",27.56759940727512,True
+Padilla-Llano et al. (2014),5,Hockett-Sherby,HS-n1,"(2, 500)",39.21634984764185,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby,HS-n1,"(2, 200)",29.63508046834205,False
+Padilla-Llano et al. (2014),5,KRR,Last,"(0.005, 0.02)",7.88168316367411,False
+Padilla-Llano et al. (2014),5,KRR,Last,"(0.005, 0.2)",5.290612790650649,False
+Padilla-Llano et al. (2014),5,KRR,Last,"(0.015, 0.02)",5.3067747596293104,False
+Padilla-Llano et al. (2014),5,KRR,Last,"(0.015, 0.2)",5.844829995278522,False
+Padilla-Llano et al. (2014),5,KRR,Last,"(0.04, 0.02)",4.810223178055732,True
+Padilla-Llano et al. (2014),5,KRR,Last,"(0.04, 0.2)",5.0635754979862195,False
+Padilla-Llano et al. (2014),5,MLP,Last,"((12,), 0.01)",5.146505908024896,False
+Padilla-Llano et al. (2014),5,MLP,Last,"((12,), 0.1)",5.10096171422865,False
+Padilla-Llano et al. (2014),5,MLP,Last,"((24, 12), 0.01)",4.485978813782854,True
+Padilla-Llano et al. (2014),5,MLP,Last,"((24, 12), 0.1)",4.592468303435937,False
+Padilla-Llano et al. (2014),5,Voce+KRR,Voce,"(0.005, 0.02)",5.597174128941316,True
+Padilla-Llano et al. (2014),5,Voce+KRR,Voce,"(0.005, 0.2)",7.814816901331272,False
+Padilla-Llano et al. (2014),5,Voce+KRR,Voce,"(0.015, 0.02)",6.201631495794012,False
+Padilla-Llano et al. (2014),5,Voce+KRR,Voce,"(0.015, 0.2)",6.768161591140048,False
+Padilla-Llano et al. (2014),5,Voce+KRR,Voce,"(0.04, 0.02)",6.45594884703354,False
+Padilla-Llano et al. (2014),5,Voce+KRR,Voce,"(0.04, 0.2)",6.656084678612953,False
+Padilla-Llano et al. (2014),5,Voce+MLP,Voce,"((12,), 0.01)",6.489177345619093,False
+Padilla-Llano et al. (2014),5,Voce+MLP,Voce,"((12,), 0.1)",6.538488614956903,False
+Padilla-Llano et al. (2014),5,Voce+MLP,Voce,"((24, 12), 0.01)",5.894090891528099,True
+Padilla-Llano et al. (2014),5,Voce+MLP,Voce,"((24, 12), 0.1)",5.934373482618566,False
+Padilla-Llano et al. (2014),5,Swift+KRR,Swift,"(0.005, 0.02)",6.905653118778765,False
+Padilla-Llano et al. (2014),5,Swift+KRR,Swift,"(0.005, 0.2)",5.674509644678358,False
+Padilla-Llano et al. (2014),5,Swift+KRR,Swift,"(0.015, 0.02)",4.283095027397203,False
+Padilla-Llano et al. (2014),5,Swift+KRR,Swift,"(0.015, 0.2)",4.868180138614722,False
+Padilla-Llano et al. (2014),5,Swift+KRR,Swift,"(0.04, 0.02)",4.349025925083948,False
+Padilla-Llano et al. (2014),5,Swift+KRR,Swift,"(0.04, 0.2)",4.177165296909434,True
+Padilla-Llano et al. (2014),5,Swift+MLP,Swift,"((12,), 0.01)",4.586474038775047,False
+Padilla-Llano et al. (2014),5,Swift+MLP,Swift,"((12,), 0.1)",4.8179166382183585,False
+Padilla-Llano et al. (2014),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.9778110855636193,False
+Padilla-Llano et al. (2014),5,Swift+MLP,Swift,"((24, 12), 0.1)",3.7538900998637326,True
+Padilla-Llano et al. (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",5.406333122087275,True
+Padilla-Llano et al. (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",6.917494951983849,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",5.631858262937422,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",5.986855166591271,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",5.912382649519038,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",6.0504437719231685,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",5.677962972732381,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",5.65384386855365,False
+Padilla-Llano et al. (2014),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",5.0640076484372765,True
+Padilla-Llano et al. (2014),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",5.120252986187208,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby,HS-n1,"(2, 3000)",41.441228981351095,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby,HS-n1,"(1, 3000)",25.888299307424088,True
+Padilla-Llano et al. (2016),5,Hockett-Sherby,HS-n1,"(2, 500)",36.00033765300414,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby,HS-n1,"(2, 200)",30.560987219804794,False
+Padilla-Llano et al. (2016),5,KRR,Last,"(0.005, 0.02)",4.411063407752959,False
+Padilla-Llano et al. (2016),5,KRR,Last,"(0.005, 0.2)",4.56706242101367,False
+Padilla-Llano et al. (2016),5,KRR,Last,"(0.015, 0.02)",3.92497129224734,False
+Padilla-Llano et al. (2016),5,KRR,Last,"(0.015, 0.2)",4.323251043422121,False
+Padilla-Llano et al. (2016),5,KRR,Last,"(0.04, 0.02)",3.4507914316455026,True
+Padilla-Llano et al. (2016),5,KRR,Last,"(0.04, 0.2)",3.7578284310725567,False
+Padilla-Llano et al. (2016),5,MLP,Last,"((12,), 0.01)",3.9431233446345777,False
+Padilla-Llano et al. (2016),5,MLP,Last,"((12,), 0.1)",3.946655321400484,False
+Padilla-Llano et al. (2016),5,MLP,Last,"((24, 12), 0.01)",3.198669519774084,True
+Padilla-Llano et al. (2016),5,MLP,Last,"((24, 12), 0.1)",3.224650212907867,False
+Padilla-Llano et al. (2016),5,Voce+KRR,Voce,"(0.005, 0.02)",4.3712958193652485,False
+Padilla-Llano et al. (2016),5,Voce+KRR,Voce,"(0.005, 0.2)",5.036657090499009,False
+Padilla-Llano et al. (2016),5,Voce+KRR,Voce,"(0.015, 0.02)",4.362348255297759,False
+Padilla-Llano et al. (2016),5,Voce+KRR,Voce,"(0.015, 0.2)",5.139234959036123,False
+Padilla-Llano et al. (2016),5,Voce+KRR,Voce,"(0.04, 0.02)",4.1848591099989045,True
+Padilla-Llano et al. (2016),5,Voce+KRR,Voce,"(0.04, 0.2)",4.913973505298255,False
+Padilla-Llano et al. (2016),5,Voce+MLP,Voce,"((12,), 0.01)",4.702400734255544,False
+Padilla-Llano et al. (2016),5,Voce+MLP,Voce,"((12,), 0.1)",4.693935012338317,False
+Padilla-Llano et al. (2016),5,Voce+MLP,Voce,"((24, 12), 0.01)",4.231524688577279,False
+Padilla-Llano et al. (2016),5,Voce+MLP,Voce,"((24, 12), 0.1)",4.125027833568523,True
+Padilla-Llano et al. (2016),5,Swift+KRR,Swift,"(0.005, 0.02)",4.02625653291025,False
+Padilla-Llano et al. (2016),5,Swift+KRR,Swift,"(0.005, 0.2)",4.541042256752153,False
+Padilla-Llano et al. (2016),5,Swift+KRR,Swift,"(0.015, 0.02)",3.4144319459074177,False
+Padilla-Llano et al. (2016),5,Swift+KRR,Swift,"(0.015, 0.2)",4.077819931475618,False
+Padilla-Llano et al. (2016),5,Swift+KRR,Swift,"(0.04, 0.02)",3.103921100646341,True
+Padilla-Llano et al. (2016),5,Swift+KRR,Swift,"(0.04, 0.2)",3.6302595418481354,False
+Padilla-Llano et al. (2016),5,Swift+MLP,Swift,"((12,), 0.01)",3.596619765760815,False
+Padilla-Llano et al. (2016),5,Swift+MLP,Swift,"((12,), 0.1)",3.5341588934502712,False
+Padilla-Llano et al. (2016),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.171093608518452,False
+Padilla-Llano et al. (2016),5,Swift+MLP,Swift,"((24, 12), 0.1)",3.1318251334654357,True
+Padilla-Llano et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",4.0261923151972585,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",4.547955128263573,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",3.8030842211648235,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",4.409139273750966,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",3.615612766631629,True
+Padilla-Llano et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",4.066945947706639,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",4.2144627908225765,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",4.2268581953052875,False
+Padilla-Llano et al. (2016),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",3.53978713097933,True
+Padilla-Llano et al. (2016),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",3.551230434476883,False
+Peterman and Schafer (2014),5,Hockett-Sherby,HS-n1,"(2, 3000)",47.00580833390528,False
+Peterman and Schafer (2014),5,Hockett-Sherby,HS-n1,"(1, 3000)",28.544954744716406,True
+Peterman and Schafer (2014),5,Hockett-Sherby,HS-n1,"(2, 500)",39.418799974177986,False
+Peterman and Schafer (2014),5,Hockett-Sherby,HS-n1,"(2, 200)",31.00532757244836,False
+Peterman and Schafer (2014),5,KRR,Last,"(0.005, 0.02)",6.294992532305743,False
+Peterman and Schafer (2014),5,KRR,Last,"(0.005, 0.2)",5.827597988011865,False
+Peterman and Schafer (2014),5,KRR,Last,"(0.015, 0.02)",5.343060496354445,False
+Peterman and Schafer (2014),5,KRR,Last,"(0.015, 0.2)",5.711828708020207,False
+Peterman and Schafer (2014),5,KRR,Last,"(0.04, 0.02)",4.999912337384575,True
+Peterman and Schafer (2014),5,KRR,Last,"(0.04, 0.2)",5.039151507560047,False
+Peterman and Schafer (2014),5,MLP,Last,"((12,), 0.01)",4.819044308311984,False
+Peterman and Schafer (2014),5,MLP,Last,"((12,), 0.1)",4.815160811582003,False
+Peterman and Schafer (2014),5,MLP,Last,"((24, 12), 0.01)",4.0338233302516455,True
+Peterman and Schafer (2014),5,MLP,Last,"((24, 12), 0.1)",4.114615780960181,False
+Peterman and Schafer (2014),5,Voce+KRR,Voce,"(0.005, 0.02)",4.984973137526152,True
+Peterman and Schafer (2014),5,Voce+KRR,Voce,"(0.005, 0.2)",8.124934454011226,False
+Peterman and Schafer (2014),5,Voce+KRR,Voce,"(0.015, 0.02)",5.310628057556728,False
+Peterman and Schafer (2014),5,Voce+KRR,Voce,"(0.015, 0.2)",6.309516180832514,False
+Peterman and Schafer (2014),5,Voce+KRR,Voce,"(0.04, 0.02)",5.721877276783649,False
+Peterman and Schafer (2014),5,Voce+KRR,Voce,"(0.04, 0.2)",5.922184057338408,False
+Peterman and Schafer (2014),5,Voce+MLP,Voce,"((12,), 0.01)",6.70733542935941,False
+Peterman and Schafer (2014),5,Voce+MLP,Voce,"((12,), 0.1)",6.5632385807023885,False
+Peterman and Schafer (2014),5,Voce+MLP,Voce,"((24, 12), 0.01)",5.247500223719426,True
+Peterman and Schafer (2014),5,Voce+MLP,Voce,"((24, 12), 0.1)",5.373735428762778,False
+Peterman and Schafer (2014),5,Swift+KRR,Swift,"(0.005, 0.02)",5.436404712805896,False
+Peterman and Schafer (2014),5,Swift+KRR,Swift,"(0.005, 0.2)",6.0184636901366995,False
+Peterman and Schafer (2014),5,Swift+KRR,Swift,"(0.015, 0.02)",4.4965691846343026,False
+Peterman and Schafer (2014),5,Swift+KRR,Swift,"(0.015, 0.2)",4.891649788590169,False
+Peterman and Schafer (2014),5,Swift+KRR,Swift,"(0.04, 0.02)",4.120741607312782,True
+Peterman and Schafer (2014),5,Swift+KRR,Swift,"(0.04, 0.2)",4.2591071688476205,False
+Peterman and Schafer (2014),5,Swift+MLP,Swift,"((12,), 0.01)",4.383598555060501,False
+Peterman and Schafer (2014),5,Swift+MLP,Swift,"((12,), 0.1)",4.596403803832678,False
+Peterman and Schafer (2014),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.7777958768144453,True
+Peterman and Schafer (2014),5,Swift+MLP,Swift,"((24, 12), 0.1)",3.813891295476787,False
+Peterman and Schafer (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",4.884623758878245,False
+Peterman and Schafer (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",7.16351973955895,False
+Peterman and Schafer (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",4.201871925010864,True
+Peterman and Schafer (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",5.218597227139232,False
+Peterman and Schafer (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",4.571538666561867,False
+Peterman and Schafer (2014),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",4.746044581382703,False
+Peterman and Schafer (2014),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",5.847757054993475,False
+Peterman and Schafer (2014),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",5.914498587628217,False
+Peterman and Schafer (2014),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",4.545853059661231,True
+Peterman and Schafer (2014),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",4.635433711275227,False
+Tao et al. (2017),5,Hockett-Sherby,HS-n1,"(2, 3000)",44.29392497549952,False
+Tao et al. (2017),5,Hockett-Sherby,HS-n1,"(1, 3000)",28.740772798222956,True
+Tao et al. (2017),5,Hockett-Sherby,HS-n1,"(2, 500)",37.997079258760685,False
+Tao et al. (2017),5,Hockett-Sherby,HS-n1,"(2, 200)",31.132216393568996,False
+Tao et al. (2017),5,KRR,Last,"(0.005, 0.02)",5.602696171936934,False
+Tao et al. (2017),5,KRR,Last,"(0.005, 0.2)",5.3786658343489755,False
+Tao et al. (2017),5,KRR,Last,"(0.015, 0.02)",5.156401190557438,False
+Tao et al. (2017),5,KRR,Last,"(0.015, 0.2)",5.626009348180033,False
+Tao et al. (2017),5,KRR,Last,"(0.04, 0.02)",4.558334632416628,True
+Tao et al. (2017),5,KRR,Last,"(0.04, 0.2)",4.938598797428395,False
+Tao et al. (2017),5,MLP,Last,"((12,), 0.01)",4.385593166601075,False
+Tao et al. (2017),5,MLP,Last,"((12,), 0.1)",4.370789127792609,False
+Tao et al. (2017),5,MLP,Last,"((24, 12), 0.01)",4.062385916089095,False
+Tao et al. (2017),5,MLP,Last,"((24, 12), 0.1)",3.9710020326213384,True
+Tao et al. (2017),5,Voce+KRR,Voce,"(0.005, 0.02)",6.008611319955753,True
+Tao et al. (2017),5,Voce+KRR,Voce,"(0.005, 0.2)",7.942639614709505,False
+Tao et al. (2017),5,Voce+KRR,Voce,"(0.015, 0.02)",6.6411455767289524,False
+Tao et al. (2017),5,Voce+KRR,Voce,"(0.015, 0.2)",7.047204864136213,False
+Tao et al. (2017),5,Voce+KRR,Voce,"(0.04, 0.02)",6.360710750992165,False
+Tao et al. (2017),5,Voce+KRR,Voce,"(0.04, 0.2)",6.78416364706868,False
+Tao et al. (2017),5,Voce+MLP,Voce,"((12,), 0.01)",7.141092221132925,False
+Tao et al. (2017),5,Voce+MLP,Voce,"((12,), 0.1)",7.079882701323015,False
+Tao et al. (2017),5,Voce+MLP,Voce,"((24, 12), 0.01)",6.2806428802324366,True
+Tao et al. (2017),5,Voce+MLP,Voce,"((24, 12), 0.1)",6.352466003149349,False
+Tao et al. (2017),5,Swift+KRR,Swift,"(0.005, 0.02)",4.754841110914468,False
+Tao et al. (2017),5,Swift+KRR,Swift,"(0.005, 0.2)",5.698778544477746,False
+Tao et al. (2017),5,Swift+KRR,Swift,"(0.015, 0.02)",4.22712580296107,False
+Tao et al. (2017),5,Swift+KRR,Swift,"(0.015, 0.2)",4.724099772394165,False
+Tao et al. (2017),5,Swift+KRR,Swift,"(0.04, 0.02)",4.165787660360315,True
+Tao et al. (2017),5,Swift+KRR,Swift,"(0.04, 0.2)",4.174828001915795,False
+Tao et al. (2017),5,Swift+MLP,Swift,"((12,), 0.01)",5.703186688693736,False
+Tao et al. (2017),5,Swift+MLP,Swift,"((12,), 0.1)",5.579318968288018,False
+Tao et al. (2017),5,Swift+MLP,Swift,"((24, 12), 0.01)",5.392028648632154,False
+Tao et al. (2017),5,Swift+MLP,Swift,"((24, 12), 0.1)",5.11536350439705,True
+Tao et al. (2017),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",4.984962485746245,True
+Tao et al. (2017),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",6.80482374280385,False
+Tao et al. (2017),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",5.494212645869278,False
+Tao et al. (2017),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",5.811711774550699,False
+Tao et al. (2017),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",5.129718221395324,False
+Tao et al. (2017),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",5.513166515904414,False
+Tao et al. (2017),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",7.105713729886029,False
+Tao et al. (2017),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",7.290398243460749,False
+Tao et al. (2017),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",5.960536629855031,False
+Tao et al. (2017),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",5.844030144452891,True
+Torabian et al. (2016),5,Hockett-Sherby,HS-n1,"(2, 3000)",47.297097688684524,False
+Torabian et al. (2016),5,Hockett-Sherby,HS-n1,"(1, 3000)",29.074549420443415,True
+Torabian et al. (2016),5,Hockett-Sherby,HS-n1,"(2, 500)",39.63553449916751,False
+Torabian et al. (2016),5,Hockett-Sherby,HS-n1,"(2, 200)",31.28413496503313,False
+Torabian et al. (2016),5,KRR,Last,"(0.005, 0.02)",5.138267211269307,False
+Torabian et al. (2016),5,KRR,Last,"(0.005, 0.2)",5.7644834760492,False
+Torabian et al. (2016),5,KRR,Last,"(0.015, 0.02)",5.021112936590315,False
+Torabian et al. (2016),5,KRR,Last,"(0.015, 0.2)",5.552662455359078,False
+Torabian et al. (2016),5,KRR,Last,"(0.04, 0.02)",5.125196661123657,False
+Torabian et al. (2016),5,KRR,Last,"(0.04, 0.2)",5.007614039964171,True
+Torabian et al. (2016),5,MLP,Last,"((12,), 0.01)",4.1259976485630165,False
+Torabian et al. (2016),5,MLP,Last,"((12,), 0.1)",4.119273757593827,False
+Torabian et al. (2016),5,MLP,Last,"((24, 12), 0.01)",3.7817370581839107,False
+Torabian et al. (2016),5,MLP,Last,"((24, 12), 0.1)",3.7805194659745927,True
+Torabian et al. (2016),5,Voce+KRR,Voce,"(0.005, 0.02)",6.526785435446032,False
+Torabian et al. (2016),5,Voce+KRR,Voce,"(0.005, 0.2)",8.108733933229807,False
+Torabian et al. (2016),5,Voce+KRR,Voce,"(0.015, 0.02)",5.506402241772801,True
+Torabian et al. (2016),5,Voce+KRR,Voce,"(0.015, 0.2)",6.30707993666422,False
+Torabian et al. (2016),5,Voce+KRR,Voce,"(0.04, 0.02)",5.930797853713196,False
+Torabian et al. (2016),5,Voce+KRR,Voce,"(0.04, 0.2)",5.9123644322907305,False
+Torabian et al. (2016),5,Voce+MLP,Voce,"((12,), 0.01)",6.451188741164441,False
+Torabian et al. (2016),5,Voce+MLP,Voce,"((12,), 0.1)",6.526143275434422,False
+Torabian et al. (2016),5,Voce+MLP,Voce,"((24, 12), 0.01)",4.91540424557639,True
+Torabian et al. (2016),5,Voce+MLP,Voce,"((24, 12), 0.1)",5.17458493962442,False
+Torabian et al. (2016),5,Swift+KRR,Swift,"(0.005, 0.02)",4.657912313880239,False
+Torabian et al. (2016),5,Swift+KRR,Swift,"(0.005, 0.2)",5.859064254359074,False
+Torabian et al. (2016),5,Swift+KRR,Swift,"(0.015, 0.02)",4.123416020570381,True
+Torabian et al. (2016),5,Swift+KRR,Swift,"(0.015, 0.2)",4.66653892419318,False
+Torabian et al. (2016),5,Swift+KRR,Swift,"(0.04, 0.02)",4.258191411171353,False
+Torabian et al. (2016),5,Swift+KRR,Swift,"(0.04, 0.2)",4.202001403581498,False
+Torabian et al. (2016),5,Swift+MLP,Swift,"((12,), 0.01)",4.608051585595745,False
+Torabian et al. (2016),5,Swift+MLP,Swift,"((12,), 0.1)",4.613632809999991,False
+Torabian et al. (2016),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.891805891240202,False
+Torabian et al. (2016),5,Swift+MLP,Swift,"((24, 12), 0.1)",3.690061197573409,True
+Torabian et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",6.58074998048862,False
+Torabian et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",7.882327958930242,False
+Torabian et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",5.16799070059531,True
+Torabian et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",5.803505415588533,False
+Torabian et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",5.629274702756487,False
+Torabian et al. (2016),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",5.441275943008397,False
+Torabian et al. (2016),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",6.5643638712262735,False
+Torabian et al. (2016),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",6.450893696555654,False
+Torabian et al. (2016),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",4.907876078257624,False
+Torabian et al. (2016),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",4.767307590500789,True
+Xia et al. (2021),5,Hockett-Sherby,HS-n1,"(2, 3000)",48.74807884391109,False
+Xia et al. (2021),5,Hockett-Sherby,HS-n1,"(1, 3000)",29.431329572586783,True
+Xia et al. (2021),5,Hockett-Sherby,HS-n1,"(2, 500)",40.44240954410452,False
+Xia et al. (2021),5,Hockett-Sherby,HS-n1,"(2, 200)",29.83365672192328,False
+Xia et al. (2021),5,KRR,Last,"(0.005, 0.02)",4.823311260157373,False
+Xia et al. (2021),5,KRR,Last,"(0.005, 0.2)",5.598816363360638,False
+Xia et al. (2021),5,KRR,Last,"(0.015, 0.02)",4.187774865659752,True
+Xia et al. (2021),5,KRR,Last,"(0.015, 0.2)",4.574618992967063,False
+Xia et al. (2021),5,KRR,Last,"(0.04, 0.02)",4.494808430029203,False
+Xia et al. (2021),5,KRR,Last,"(0.04, 0.2)",4.254385914922091,False
+Xia et al. (2021),5,MLP,Last,"((12,), 0.01)",3.8650807773623352,False
+Xia et al. (2021),5,MLP,Last,"((12,), 0.1)",3.8626238731820663,False
+Xia et al. (2021),5,MLP,Last,"((24, 12), 0.01)",3.891192891270941,False
+Xia et al. (2021),5,MLP,Last,"((24, 12), 0.1)",3.7907792642333047,True
+Xia et al. (2021),5,Voce+KRR,Voce,"(0.005, 0.02)",4.2043174087446005,False
+Xia et al. (2021),5,Voce+KRR,Voce,"(0.005, 0.2)",5.713297265141601,False
+Xia et al. (2021),5,Voce+KRR,Voce,"(0.015, 0.02)",3.7150602735545326,True
+Xia et al. (2021),5,Voce+KRR,Voce,"(0.015, 0.2)",4.283632523537682,False
+Xia et al. (2021),5,Voce+KRR,Voce,"(0.04, 0.02)",4.294550650691029,False
+Xia et al. (2021),5,Voce+KRR,Voce,"(0.04, 0.2)",4.134403465790103,False
+Xia et al. (2021),5,Voce+MLP,Voce,"((12,), 0.01)",4.388545878986299,False
+Xia et al. (2021),5,Voce+MLP,Voce,"((12,), 0.1)",4.387611645822421,False
+Xia et al. (2021),5,Voce+MLP,Voce,"((24, 12), 0.01)",3.9915129015333926,False
+Xia et al. (2021),5,Voce+MLP,Voce,"((24, 12), 0.1)",3.833408148288436,True
+Xia et al. (2021),5,Swift+KRR,Swift,"(0.005, 0.02)",4.079507020022444,False
+Xia et al. (2021),5,Swift+KRR,Swift,"(0.005, 0.2)",5.423767050434852,False
+Xia et al. (2021),5,Swift+KRR,Swift,"(0.015, 0.02)",3.499387059044155,True
+Xia et al. (2021),5,Swift+KRR,Swift,"(0.015, 0.2)",3.9250881590696434,False
+Xia et al. (2021),5,Swift+KRR,Swift,"(0.04, 0.02)",3.906517681385471,False
+Xia et al. (2021),5,Swift+KRR,Swift,"(0.04, 0.2)",3.7965563089626486,False
+Xia et al. (2021),5,Swift+MLP,Swift,"((12,), 0.01)",4.183461843781024,False
+Xia et al. (2021),5,Swift+MLP,Swift,"((12,), 0.1)",4.126185141566029,False
+Xia et al. (2021),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.7333783521352255,False
+Xia et al. (2021),5,Swift+MLP,Swift,"((24, 12), 0.1)",3.72375173576809,True
+Xia et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",4.546583934236832,False
+Xia et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",5.958985023933707,False
+Xia et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",3.8057337424135267,True
+Xia et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",4.62388744617469,False
+Xia et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",4.140345257573928,False
+Xia et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",4.3526994544716855,False
+Xia et al. (2021),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",4.635987547346487,False
+Xia et al. (2021),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",4.6821569610596985,False
+Xia et al. (2021),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",3.9540077627263694,False
+Xia et al. (2021),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",3.8338140255442417,True
+Yu and Schafer (2003),5,Hockett-Sherby,HS-n1,"(2, 3000)",50.571503084221085,False
+Yu and Schafer (2003),5,Hockett-Sherby,HS-n1,"(1, 3000)",27.266680386760783,True
+Yu and Schafer (2003),5,Hockett-Sherby,HS-n1,"(2, 500)",41.81003522428632,False
+Yu and Schafer (2003),5,Hockett-Sherby,HS-n1,"(2, 200)",32.094167710511286,False
+Yu and Schafer (2003),5,KRR,Last,"(0.005, 0.02)",5.104946136236263,False
+Yu and Schafer (2003),5,KRR,Last,"(0.005, 0.2)",5.573414983461398,False
+Yu and Schafer (2003),5,KRR,Last,"(0.015, 0.02)",4.640998603471677,False
+Yu and Schafer (2003),5,KRR,Last,"(0.015, 0.2)",5.049453000292264,False
+Yu and Schafer (2003),5,KRR,Last,"(0.04, 0.02)",4.375618335725046,True
+Yu and Schafer (2003),5,KRR,Last,"(0.04, 0.2)",4.409643346721909,False
+Yu and Schafer (2003),5,MLP,Last,"((12,), 0.01)",4.722065365874138,False
+Yu and Schafer (2003),5,MLP,Last,"((12,), 0.1)",4.722862493170904,False
+Yu and Schafer (2003),5,MLP,Last,"((24, 12), 0.01)",4.168366789604517,False
+Yu and Schafer (2003),5,MLP,Last,"((24, 12), 0.1)",4.158107495677648,True
+Yu and Schafer (2003),5,Voce+KRR,Voce,"(0.005, 0.02)",4.827382476610291,True
+Yu and Schafer (2003),5,Voce+KRR,Voce,"(0.005, 0.2)",6.057415179319318,False
+Yu and Schafer (2003),5,Voce+KRR,Voce,"(0.015, 0.02)",4.91748262853344,False
+Yu and Schafer (2003),5,Voce+KRR,Voce,"(0.015, 0.2)",5.578002576099535,False
+Yu and Schafer (2003),5,Voce+KRR,Voce,"(0.04, 0.02)",4.843697123057366,False
+Yu and Schafer (2003),5,Voce+KRR,Voce,"(0.04, 0.2)",5.201144442348548,False
+Yu and Schafer (2003),5,Voce+MLP,Voce,"((12,), 0.01)",5.841385702645036,False
+Yu and Schafer (2003),5,Voce+MLP,Voce,"((12,), 0.1)",5.769103830930861,False
+Yu and Schafer (2003),5,Voce+MLP,Voce,"((24, 12), 0.01)",5.107475926587847,False
+Yu and Schafer (2003),5,Voce+MLP,Voce,"((24, 12), 0.1)",4.925843400538161,True
+Yu and Schafer (2003),5,Swift+KRR,Swift,"(0.005, 0.02)",4.650851824854073,False
+Yu and Schafer (2003),5,Swift+KRR,Swift,"(0.005, 0.2)",5.834173667944679,False
+Yu and Schafer (2003),5,Swift+KRR,Swift,"(0.015, 0.02)",4.16210183845371,False
+Yu and Schafer (2003),5,Swift+KRR,Swift,"(0.015, 0.2)",4.745051393739674,False
+Yu and Schafer (2003),5,Swift+KRR,Swift,"(0.04, 0.02)",4.145139560473533,True
+Yu and Schafer (2003),5,Swift+KRR,Swift,"(0.04, 0.2)",4.232664924843448,False
+Yu and Schafer (2003),5,Swift+MLP,Swift,"((12,), 0.01)",4.731227263995131,False
+Yu and Schafer (2003),5,Swift+MLP,Swift,"((12,), 0.1)",4.723372950467993,False
+Yu and Schafer (2003),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.9482678231229795,True
+Yu and Schafer (2003),5,Swift+MLP,Swift,"((24, 12), 0.1)",4.0396041573566785,False
+Yu and Schafer (2003),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",4.609212746420309,False
+Yu and Schafer (2003),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",5.699490796107595,False
+Yu and Schafer (2003),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",4.465592706911946,False
+Yu and Schafer (2003),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",4.985864634165274,False
+Yu and Schafer (2003),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",4.398312835106699,True
+Yu and Schafer (2003),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",4.5186627988719374,False
+Yu and Schafer (2003),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",5.416645345556286,False
+Yu and Schafer (2003),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",5.526932033050375,False
+Yu and Schafer (2003),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",4.417337303344508,False
+Yu and Schafer (2003),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",4.248862857844263,True
+Zhang et al. (2021),5,Hockett-Sherby,HS-n1,"(2, 3000)",47.16677036375832,False
+Zhang et al. (2021),5,Hockett-Sherby,HS-n1,"(1, 3000)",28.00982986156095,True
+Zhang et al. (2021),5,Hockett-Sherby,HS-n1,"(2, 500)",39.60891442150075,False
+Zhang et al. (2021),5,Hockett-Sherby,HS-n1,"(2, 200)",31.388625789244237,False
+Zhang et al. (2021),5,KRR,Last,"(0.005, 0.02)",4.466427499868168,False
+Zhang et al. (2021),5,KRR,Last,"(0.005, 0.2)",5.291483733646206,False
+Zhang et al. (2021),5,KRR,Last,"(0.015, 0.02)",3.9267506484724297,False
+Zhang et al. (2021),5,KRR,Last,"(0.015, 0.2)",4.456977305645136,False
+Zhang et al. (2021),5,KRR,Last,"(0.04, 0.02)",4.067320111100189,False
+Zhang et al. (2021),5,KRR,Last,"(0.04, 0.2)",3.9212664196308253,True
+Zhang et al. (2021),5,MLP,Last,"((12,), 0.01)",3.8830792057839045,False
+Zhang et al. (2021),5,MLP,Last,"((12,), 0.1)",3.8974331501075796,False
+Zhang et al. (2021),5,MLP,Last,"((24, 12), 0.01)",3.6154671361242356,False
+Zhang et al. (2021),5,MLP,Last,"((24, 12), 0.1)",3.549495140103773,True
+Zhang et al. (2021),5,Voce+KRR,Voce,"(0.005, 0.02)",4.320549296744512,False
+Zhang et al. (2021),5,Voce+KRR,Voce,"(0.005, 0.2)",5.754870784883417,False
+Zhang et al. (2021),5,Voce+KRR,Voce,"(0.015, 0.02)",4.134429796330457,True
+Zhang et al. (2021),5,Voce+KRR,Voce,"(0.015, 0.2)",4.908341915251892,False
+Zhang et al. (2021),5,Voce+KRR,Voce,"(0.04, 0.02)",4.376726842062015,False
+Zhang et al. (2021),5,Voce+KRR,Voce,"(0.04, 0.2)",4.465616816868936,False
+Zhang et al. (2021),5,Voce+MLP,Voce,"((12,), 0.01)",4.8913384955251535,False
+Zhang et al. (2021),5,Voce+MLP,Voce,"((12,), 0.1)",5.008003158692129,False
+Zhang et al. (2021),5,Voce+MLP,Voce,"((24, 12), 0.01)",4.038541803717319,False
+Zhang et al. (2021),5,Voce+MLP,Voce,"((24, 12), 0.1)",3.9254511288918477,True
+Zhang et al. (2021),5,Swift+KRR,Swift,"(0.005, 0.02)",4.165825359813001,False
+Zhang et al. (2021),5,Swift+KRR,Swift,"(0.005, 0.2)",5.5860838501545995,False
+Zhang et al. (2021),5,Swift+KRR,Swift,"(0.015, 0.02)",3.6868974273828434,True
+Zhang et al. (2021),5,Swift+KRR,Swift,"(0.015, 0.2)",4.387499350601599,False
+Zhang et al. (2021),5,Swift+KRR,Swift,"(0.04, 0.02)",3.8337860071242096,False
+Zhang et al. (2021),5,Swift+KRR,Swift,"(0.04, 0.2)",4.003083027072302,False
+Zhang et al. (2021),5,Swift+MLP,Swift,"((12,), 0.01)",4.010987140033018,False
+Zhang et al. (2021),5,Swift+MLP,Swift,"((12,), 0.1)",3.995960946664375,False
+Zhang et al. (2021),5,Swift+MLP,Swift,"((24, 12), 0.01)",3.4787781916398717,True
+Zhang et al. (2021),5,Swift+MLP,Swift,"((24, 12), 0.1)",3.5556317029941664,False
+Zhang et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.02)",4.082585820897893,False
+Zhang et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.005, 0.2)",5.417348607252745,False
+Zhang et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.02)",3.7194046994328454,True
+Zhang et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.015, 0.2)",4.386886660219334,False
+Zhang et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.02)",3.9929086890293566,False
+Zhang et al. (2021),5,Hockett-Sherby+KRR,HS-n1,"(0.04, 0.2)",3.8854777322351537,False
+Zhang et al. (2021),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.01)",4.238892339203286,False
+Zhang et al. (2021),5,Hockett-Sherby+MLP,HS-n1,"((12,), 0.1)",4.516613296468498,False
+Zhang et al. (2021),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.01)",3.6987203054359234,False
+Zhang et al. (2021),5,Hockett-Sherby+MLP,HS-n1,"((24, 12), 0.1)",3.6691428004172626,True
